@@ -6,4 +6,5 @@ A free study app for maths, physics, chemistry and biology, with lesson videos, 
 
 - `index.html`: the app
 - `lessons/`: lessons and question sets
+- `sw.js`: lets the app open without internet; add new lesson files to its list
 - `videos.js` and `thumbs/`: the channel's videos, updated by `tools/sync-videos.js`

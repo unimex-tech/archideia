@@ -7,7 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Free maths, physics, chemistry and biology lessons for high school students, with videos, notes and practice questions that explain every answer.">
 <meta name="theme-color" content="#05070f">
-<link rel="icon" href="emblem.jpg">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=STIX+Two+Text:ital,wght@0,400;0,500;1,400;1,500&display=swap">
 <style>
 /* ---------- base */
@@ -115,6 +117,8 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
 
 /* ---------- notes and progress */
 .note{border-top:1px solid var(--line);padding:22px 0;margin-top:22px}.note+.note{margin-top:0}.note input{font-weight:600;font-size:20px;margin-bottom:10px}.note textarea{min-height:130px;resize:vertical;margin-bottom:12px}
+.install{margin-top:40px;background:var(--deep);border-radius:18px;padding:20px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}.install>div:first-child{flex:1 1 300px}.install h2{font-size:22px;margin:0 0 6px}.install p,.install ol{margin:0;color:var(--soft)}.install ol{padding-left:20px;margin-top:8px}
+.nonet{height:100%;min-height:200px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:20px}.nonet p{margin:0;max-width:34ch}
 #undo{position:fixed;left:50%;bottom:calc(92px + var(--sb));transform:translateX(-50%);background:var(--ink);color:#05070f;border-radius:99px;padding:8px 8px 8px 20px;gap:14px;flex-wrap:nowrap;z-index:9}#undo button{color:#fff}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 40px}.nums b{display:block;font-size:clamp(46px,10vw,88px);line-height:1;font-weight:700;letter-spacing:-.03em}.nums div:first-child b{color:var(--gold)}.nums span{font-size:15px;line-height:1.3;display:block;color:var(--soft);margin-top:6px}
 .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;max-width:520px;margin:4px 0 40px;text-align:center;font-size:14px;color:var(--soft)}.week i{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:var(--deep);margin-bottom:6px}.week .on i{background:var(--gold);color:#05070f}
@@ -158,6 +162,7 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
     <div class="shelf"><h2>Subjects</h2><div class="tiles" data-tiles></div></div>
     <div id="day"></div>
     <div id="again" hidden><p></p><button class="main" id="againGo">Try them again</button></div>
+    <div class="install" data-install="home" hidden></div>
   </div>
 </section>
 
@@ -210,6 +215,7 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
   <h2>This week</h2><div class="week" id="week"></div>
   <h2>Right answers by subject</h2><div id="meters"></div>
   <h2 style="margin-top:40px">Best scores</h2><div id="bests"></div>
+  <div class="install" data-install="progress" hidden></div>
   <p class="soft" style="margin-top:36px;font-size:15px">Your progress is kept on this device only. ARCHIDEIA: Where Knowledge Meets Possibility.</p>
 </div></section>
 <dialog id="clip" aria-labelledby="clipT"><div class="row"><b id="clipT"></b><button id="clipX">Close</button></div><div id="clipV"></div></dialog>
@@ -354,8 +360,12 @@ function cover(l) {
   $("player").innerHTML = `<button class="cover">${pic(l.subject)}${l.cover ? `<img src="${l.cover}" alt="">` : thumb(l.youtube)}<span>${PLAY}${outside ? "Watch on YouTube" : at ? "Continue from " + clock(at) : "Play the lesson"}</span></button>`;
   $("player").firstChild.onclick = () => outside ? $("yt").click() : player(l, at);
 }
+// Videos need internet. Everything else is saved on the device.
+const NONET = `<div class="nonet"><p>You're not connected. Videos need internet, but notes and practice questions still work.</p><button>Try again</button></div>`;
 async function player(l, at) {
   const p = $("player");
+  if (!navigator.onLine && !inClaude) { stopVideo(true); p.innerHTML = NONET; p.querySelector("button").onclick = () => player(l, at); return; }
+  if (p.querySelector(".nonet")) p.innerHTML = "";
   if (inClaude) {
     if (!l.file) return $("yt").click();
     let v = p.querySelector("video");
@@ -383,6 +393,7 @@ async function player(l, at) {
 document.addEventListener("click", e => {
   const a = e.target.closest("[data-clip]"); if (!a || inClaude || e.ctrlKey || e.metaKey) return;
   e.preventDefault(); stopVideo(); const v = VIDS.find(x => x.id === a.dataset.clip); $("clipT").textContent = v.title;
+  if (!navigator.onLine) { $("clipV").innerHTML = NONET; $("clipV").querySelector("button").onclick = () => { $("clip").close(); a.click(); }; return $("clip").showModal(); }
   $("clipV").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&playsinline=1&rel=0" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`; $("clip").showModal();
 });
 $("clip").addEventListener("close", () => $("clipV").innerHTML = "");
@@ -504,6 +515,29 @@ function progress() {
   const b = DECKS.filter(x => S.best[x.id] != null);
   $("bests").innerHTML = b.length ? `<div class="sets" style="margin:0">` + b.map(x => `<a class="set ${x.subject}" href="#${x.id}-practice">${pic(x.subject)}<b>${esc(x.title)}</b><span>${S.best[x.id]} out of ${x.quiz.length}</span></a>`).join("") + "</div>" : `<p class="soft">Finish a practice set and your best score appears here.</p>`;
 }
+
+// ---------- keeping the app on a phone, and working without internet
+const installed = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const apple = /iphone|ipad|ipod/i.test(navigator.userAgent) || (/macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+let ask = null;
+function offer() {
+  document.querySelectorAll("[data-install]").forEach(e => {
+    const home = e.dataset.install === "home";
+    e.hidden = installed || inClaude || !(ask || apple) || (home && !!S.noInstall); if (e.hidden) return;
+    e.innerHTML = `<div><h2>Keep ARCHIDEIA on your ${apple ? "home screen" : "device"}</h2>${apple
+      ? `<p>It opens like an app, and notes and questions work without internet.</p><ol><li>Tap the Share button in your browser. It may be inside the menu with three dots.</li><li>Choose Add to Home Screen, then Add.</li></ol><p style="margin-top:8px">Notes and scores you already have here don't move to the new app, so copy any notes you want to keep.</p>`
+      : `<p>It opens like an app, and notes and questions work without internet. Videos still need a connection.</p>`}</div><div class="row">${apple ? "" : `<button class="main" data-go>Install</button>`}${home ? `<button data-no>${apple ? "Close" : "Not now"}</button>` : ""}</div>`;
+    const go = e.querySelector("[data-go]"), no = e.querySelector("[data-no]");
+    if (go) go.onclick = async () => { const p = ask; ask = null; if (p) { p.prompt(); await p.userChoice.catch(() => {}); } offer(); };
+    if (no) no.onclick = () => { S.noInstall = true; save(); offer(); };
+  });
+}
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); ask = e; offer(); });
+addEventListener("appinstalled", () => { ask = null; offer(); });
+offer();
+if (location.protocol === "https:" && !inClaude && navigator.serviceWorker) navigator.serviceWorker.register("sw.js").catch(() => {});
+// In the installed app, ask the phone not to clear notes when it runs low on space.
+if (installed && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
 // ---------- moving between screens
 const VIEWS = ["home","learn","subject","lesson","practise","quiz","notes","progress"], TAB = {home:0, learn:1, subject:1, lesson:1, practise:2, notes:3, progress:4};
