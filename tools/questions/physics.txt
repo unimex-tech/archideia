@@ -1,0 +1,353 @@
+# physics-motion | Motion
+? What does acceleration tell you?
+= How quickly the velocity is changing
+- How fast something is moving :: That's speed.
+- How far something has moved :: That's distance.
+- How hard something is pushed :: That's force. A force can cause an acceleration.
+! Acceleration is the change in velocity divided by the time it takes.
+N A car goes from 0 to 20 m/s in 5 s. What is its acceleration?
+= 4 | m/s²
+% 20/5
+- 100 :: You multiplied. Acceleration is the change in velocity ÷ time.
+- 0.25 :: You divided the wrong way round. It's 20 ÷ 5.
+! The velocity changes by 20 m/s in 5 s. 20 ÷ 5 = 4.
+N A cyclist rides at 6 m/s for 30 s. How far do they go?
+= 180 | m
+% 6*30
+- 5 :: You divided. Distance is speed × time.
+- 0.2 :: You divided. Distance is speed × time.
+! Distance = speed × time = 6 × 30 = 180.
+? What does the area under a speed-time graph show?
+= The distance travelled
+- The acceleration :: That's the gradient of the line.
+- The top speed :: That's the highest point of the line.
+- The time taken :: You read that along the bottom of the graph.
+! Speed × time gives distance, and that is the area under the line.
+T Something can move at a steady speed and still be accelerating.
+! If it turns, its direction changes, so its velocity changes. That's an acceleration.
+? What does the gradient of a distance-time graph show?
+= The speed
+- The acceleration :: That's the gradient of a speed-time graph.
+- The total distance :: You read that from the side of the graph.
+- The force :: This graph doesn't show force.
+! The gradient is distance ÷ time, which is speed.
+N A train slows from 30 m/s to 10 m/s in 4 s. By how many m/s does its speed drop each second?
+= 5 | m/s
+% (30-10)/4
+- 10 :: You added the speeds. Use the change: 30 − 10 = 20.
+- 20 :: That's the whole change. Divide it by the 4 seconds.
+! The speed changes by 20 m/s in 4 s. 20 ÷ 4 = 5.
+M Which of these only have a size, not a direction?
++ Time
++ Mass
++ Speed
+- Velocity :: Velocity is speed in a direction.
+- Force :: A force always pushes or pulls in a direction.
+! These are called scalars. Quantities with a direction are called vectors.
+P Match each quantity to its unit.
+& Distance => m
+& Speed => m/s
+& Acceleration => m/s²
+& Time => s
+! Speed is metres each second. Acceleration is how many m/s it changes by, each second.
+? You walk 3 m east, then 4 m west. What is your displacement?
+= 1 m west
+- 7 m :: That's the distance you walked. Displacement is how far you are from the start, and which way.
+- 1 m east :: You went further west than east, so you end up west of the start.
+- 5 m :: That would be right if you had turned a corner. East and west are opposite directions.
+! 4 − 3 = 1, and the longer walk was west.
+
+# physics-forces | Forces
+? The forces on a moving object are balanced. What happens?
+= It keeps moving at the same speed in a straight line
+- It slows down and stops :: That needs an unbalanced force, such as friction.
+- It speeds up :: That needs an unbalanced force in the direction it's moving.
+- It starts to turn :: That needs an unbalanced force to one side.
+! With no resultant force, the motion doesn't change. This is Newton's first law.
+N A resultant force of 10 N acts on a 2 kg box. What is its acceleration?
+= 5 | m/s²
+% 10/2
+- 20 :: You multiplied. Acceleration is force ÷ mass.
+- 0.2 :: You divided the wrong way round. It's 10 ÷ 2.
+! Force = mass × acceleration, so acceleration = 10 ÷ 2 = 5.
+N What is the weight of a 6 kg bag on Earth? Use 10 N/kg.
+= 60 | N
+% 6*10
+- 0.6 :: You divided. Weight is mass × gravity.
+- 6 :: 6 is the mass in kilograms. Multiply it by 10 to get the weight.
+! Weight = mass × gravity = 6 × 10 = 60.
+F Your mass is smaller on the Moon than on Earth.
+! Your weight is smaller, because the Moon's gravity is weaker. Your mass stays the same.
+? You push a wall with a force of 50 N. What does the wall do?
+= It pushes you back with 50 N
+- It pushes you back with less than 50 N :: The two forces are always equal in size.
+- Nothing, because it isn't moving :: Even still objects push back.
+- It pushes you back with more than 50 N :: The two forces are always equal in size.
+! Forces come in equal and opposite pairs. This is Newton's third law.
+? A skydiver falls at a steady speed. What is true?
+= Air resistance is equal to their weight
+- No forces act on them :: Two forces act: weight and air resistance.
+- Air resistance is bigger than their weight :: Then they would be slowing down.
+- Their weight has disappeared :: Gravity still pulls them the whole time.
+! The two forces are balanced, so the speed stays the same. This is terminal velocity.
+M Which of these make a car's braking distance longer?
++ A wet road
++ Worn tyres
++ A higher speed
+- A tired driver :: Being tired makes the thinking distance longer, not the braking distance.
+- Looking at a phone :: A phone makes the thinking distance longer, not the braking distance.
+! Braking distance starts when the brakes go on. It depends on the car, the road and the speed.
+N A force of 12 N stretches a spring by 0.3 m. What is its spring constant?
+= 40 | N/m
+% 12/0.3
+- 3.6 :: You multiplied. The spring constant is force ÷ extension.
+- 0.025 :: You divided the wrong way round. It's 12 ÷ 0.3.
+! Force = spring constant × extension, so it's 12 ÷ 0.3 = 40.
+P Match each force to what it does.
+& Weight => Pulls towards the centre of the Earth
+& Friction => Acts against things sliding
+& Tension => Pulls along a stretched rope
+& Upthrust => Pushes up on things in a liquid
+! Friction and air resistance act against motion. Upthrust is why things float.
+? You push a door with 20 N, 0.8 m from the hinge. What is the turning effect (moment)?
+= 16 N m
+% 20*0.8
+- 25 N m :: You divided. A moment is force × distance.
+- 20.8 N m :: You added. A moment is force × distance.
+- 0.04 N m :: You divided the distance by the force. A moment is force × distance.
+! Moment = force × distance from the hinge = 20 × 0.8 = 16.
+
+# physics-energy | Energy
+N What is the kinetic energy of a 2 kg ball moving at 3 m/s?
+= 9 | J
+% 0.5*2*3**2
+- 18 :: Don't forget the half: ½ × 2 × 3².
+- 3 :: Square the speed first: 3² = 9.
+! Kinetic energy = ½ × mass × speed² = ½ × 2 × 9 = 9.
+N A 5 kg box is lifted 2 m. How much gravitational potential energy does it gain? Use 10 N/kg.
+= 100 | J
+% 5*10*2
+- 10 :: Multiply by gravity as well: 5 × 10 × 2.
+- 25 :: Multiply by the height, don't divide by it.
+! Energy gained = mass × gravity × height = 5 × 10 × 2 = 100.
+? A car's speed doubles. What happens to its kinetic energy?
+= It becomes 4 times bigger
+- It doubles :: The speed is squared, so doubling it gives 2² = 4.
+- It stays the same :: Kinetic energy depends on speed.
+- It halves :: Faster things have more kinetic energy, not less.
+! Kinetic energy depends on speed², and 2² = 4.
+F When a lamp is on, energy is destroyed.
+! Energy is never destroyed. The lamp transfers it to the surroundings as light and heat.
+N A machine transfers 600 J in 20 s. What is its power?
+= 30 | W
+% 600/20
+- 12000 :: You multiplied. Power is energy ÷ time.
+- 0.033 :: You divided the wrong way round. It's 600 ÷ 20.
+! Power = energy ÷ time = 600 ÷ 20 = 30.
+N A motor is given 200 J and does 150 J of useful work. What is its efficiency, as a percentage?
+= 75 | %
+% 150/200*100
+- 25 :: That's the part that is wasted.
+- 133 :: You divided the wrong way round. Efficiency can't be more than 100%.
+- 0.75 :: That's the efficiency as a decimal. Multiply by 100 to get a percentage.
+! 150 ÷ 200 = 0.75, which is 75%.
+? A ball falls, with no air resistance. How does its energy change?
+= From gravitational potential to kinetic
+- From kinetic to gravitational potential :: That happens when a ball goes up.
+- Its total energy goes up :: The total stays the same. It only changes from one kind to another.
+- It loses all its energy as it falls :: The ball speeds up, so its kinetic energy grows.
+! It gets lower and faster, so potential energy becomes kinetic energy.
+P Match each kind of heating to how it works.
+& Conduction => Vibrations pass from particle to particle
+& Convection => Warm liquid or gas rises
+& Radiation => Infrared waves carry the energy
+! Only radiation can carry energy through empty space.
+M Which of these are renewable?
++ Wind
++ Solar
++ Tides
+- Natural gas :: Natural gas is a fossil fuel, and it will run out.
+- Nuclear :: Nuclear makes little carbon dioxide, but its uranium fuel will run out.
+! Renewable sources don't run out as we use them.
+? You push a box 4 m with a force of 50 N. How much work do you do?
+= 200 J
+% 50*4
+- 12.5 J :: You divided. Work is force × distance.
+- 54 J :: You added. Work is force × distance.
+- 0.08 J :: You divided. Work is force × distance.
+! Work = force × distance = 50 × 4 = 200.
+
+# physics-waves | Waves
+N A wave has a frequency of 5 Hz and a wavelength of 2 m. What is its speed?
+= 10 | m/s
+% 5*2
+- 2.5 :: You divided. Wave speed is frequency × wavelength.
+- 0.4 :: You divided. Wave speed is frequency × wavelength.
+! Speed = frequency × wavelength = 5 × 2 = 10.
+? What kind of wave is sound?
+= Longitudinal
+- Transverse :: In transverse waves, such as light, the vibrations go across the direction of travel.
+- Electromagnetic :: Those can cross empty space. Sound needs a material.
+- Sound isn't a wave :: Sound is a wave made of vibrating particles.
+! The particles move back and forth along the direction the sound travels.
+T Light can travel through empty space.
+! That's how sunlight reaches us. Sound can't do this, because it needs particles.
+? What is the amplitude of a wave?
+= The height from the middle to the top
+- The distance from one top to the next :: That's the wavelength.
+- The height from the bottom to the top :: That's twice the amplitude.
+- The number of waves each second :: That's the frequency.
+! Amplitude is measured from the resting position to the top of a peak.
+O Put these electromagnetic waves in order, longest wavelength first.
+> Radio waves
+> Microwaves
+> Infrared
+> Visible light
+> Ultraviolet
+> X-rays
+! The wavelength gets shorter and the frequency gets higher from radio waves to X-rays.
+? Light goes from air into glass at an angle. What happens?
+= It slows down and bends towards the normal
+- It speeds up and bends away from the normal :: That happens when light leaves the glass.
+- It slows down and bends away from the normal :: When light slows down, it bends towards the normal.
+- It carries on in a straight line :: That only happens if it hits the glass straight on.
+! Light is slower in glass, so it bends towards the normal. This is refraction.
+N 20 waves pass a point in 4 s. What is the frequency?
+= 5 | Hz
+% 20/4
+- 80 :: You multiplied. Frequency is the number of waves ÷ time.
+- 0.2 :: That's the time for one wave. Frequency is 20 ÷ 4.
+! Frequency is the number of waves each second: 20 ÷ 4 = 5.
+? You make a sound louder. What changes in the wave?
+= Its amplitude gets bigger
+- Its frequency gets higher :: That gives a higher note, not a louder one.
+- Its wavelength gets longer :: That gives a lower note, not a louder one.
+- It travels faster :: Loud and quiet sounds travel at the same speed in the same air.
+! Louder sounds have bigger vibrations, so the amplitude is bigger.
+M Which of these are transverse waves?
++ Light
++ Radio waves
++ X-rays
+- Sound :: Sound is longitudinal.
+- Ultrasound :: Ultrasound is very high-pitched sound, so it's longitudinal.
+! All electromagnetic waves are transverse. Sound waves are longitudinal.
+N You shout at a cliff and hear the echo 2 s later. Sound travels at 340 m/s. How far away is the cliff?
+= 340 | m
+% 340*2/2
+- 680 :: That's the distance there and back. Halve it.
+- 170 :: The sound travels 340 × 2 = 680 m there and back. Half of that is 340 m.
+! 340 × 2 = 680 m there and back, so the cliff is 340 m away.
+
+# physics-electricity | Electricity
+N A current of 2 A flows through a 6 Ω resistor. What is the voltage across it?
+= 12 | V
+% 2*6
+- 3 :: You divided. Voltage is current × resistance.
+- 0.33 :: You divided. Voltage is current × resistance.
+! V = I × R = 2 × 6 = 12.
+? What is electric current?
+= The flow of charge
+- The push that makes charge move :: That's voltage, also called potential difference.
+- How hard it is for charge to flow :: That's resistance.
+- The energy transferred each second :: That's power.
+! Current tells you how much charge passes each second.
+? What is true about the current in a series circuit?
+= It's the same everywhere
+- It gets used up on the way round :: Charge isn't used up. The energy is what gets transferred.
+- It splits at each bulb :: It splits in a parallel circuit. A series circuit has only one path.
+- It's biggest next to the battery :: There is only one path, so it's the same all the way round.
+! There is only one path, so the same charge flows through every part.
+F Adding another bulb in series makes all the bulbs brighter.
+! It adds resistance, so the current drops and the bulbs get dimmer.
+N A heater uses 230 V and a current of 2 A. What is its power?
+= 460 | W
+% 230*2
+- 115 :: You divided. Power is voltage × current.
+! P = V × I = 230 × 2 = 460.
+? Why are the lights in a house wired in parallel?
+= Each one can be switched on and off by itself
+- So that they share the voltage :: That's a series circuit. In parallel, each light gets the full voltage.
+- So that if one breaks, they all go off :: That's what happens in series. In parallel, the others stay on.
+- So that they use no energy :: Every light that is on transfers energy.
+! Each light has its own path, so it works by itself and gets the full voltage.
+N A 4 Ω resistor and a 6 Ω resistor are joined in series. What is the total resistance?
+= 10 | Ω
+% 4+6
+- 2.4 :: That's the total if they were in parallel.
+- 24 :: In series, add the resistances. Don't multiply them.
+! In series, add them: 4 + 6 = 10.
+P Match each electrical quantity to its unit.
+& Current => ampere (A)
+& Voltage => volt (V)
+& Resistance => ohm (Ω)
+& Power => watt (W)
+! One volt across one ohm gives a current of one ampere.
+M Which of these conduct electricity well?
++ Copper
++ Graphite
++ Salty water
+- Glass :: Glass is an insulator.
+- Rubber :: Rubber is an insulator. That's why it covers wires.
+! Conductors have charged particles that are free to move.
+? How do you connect the meters in a circuit?
+= Ammeter in series, voltmeter in parallel
+- Ammeter in parallel, voltmeter in series :: It's the other way round.
+- Both in series :: A voltmeter compares two points, so it goes across the component.
+- Both in parallel :: The current must pass through the ammeter, so it goes in series.
+! Current flows through the ammeter. The voltmeter goes across the part you're measuring.
+
+# physics-pressure | Momentum and pressure
+N What is the momentum of a 3 kg ball moving at 4 m/s?
+= 12 | kg m/s
+% 3*4
+- 0.75 :: You divided. Momentum is mass × velocity.
+- 24 :: That's the kinetic energy. Momentum is mass × velocity.
+! Momentum = mass × velocity = 3 × 4 = 12.
+N A force of 200 N presses on an area of 0.5 m². What is the pressure?
+= 400 | Pa
+% 200/0.5
+- 100 :: You multiplied. Pressure is force ÷ area.
+- 0.0025 :: You divided the wrong way round. It's 200 ÷ 0.5.
+! Pressure = force ÷ area = 200 ÷ 0.5 = 400.
+? Why do snowshoes stop you sinking into snow?
+= They spread your weight over a bigger area
+- They make you lighter :: Your weight stays the same. It's just spread out.
+- They push you upwards more than you push down :: The forces are equal. The bigger area makes the pressure lower.
+- They make the pressure bigger :: They make it smaller, so you don't sink.
+! The same force over a bigger area gives a lower pressure.
+T If no outside force acts, the total momentum before a crash equals the total momentum after it.
+! This is called conservation of momentum.
+N A 2 kg trolley at 6 m/s hits a still 1 kg trolley, and they stick together. How fast do they move?
+= 4 | m/s
+% 2*6/3
+- 12 :: That's the total momentum. Divide it by the total mass, 3 kg.
+- 6 :: They have more mass together, so they must move more slowly than 6 m/s.
+- 3 :: Divide the momentum by the total mass: 12 ÷ 3.
+! The momentum before is 2 × 6 = 12. After, the mass is 3 kg, so the speed is 12 ÷ 3 = 4.
+? You swim deeper in a pool. What happens to the pressure on you?
+= It increases, because there is more water above you
+- It decreases, because you're further from the air :: Deeper means more water above you, so more pressure.
+- It stays the same :: Pressure in a liquid depends on depth.
+- It only changes in salt water :: It increases with depth in any liquid.
+! The weight of the water above you pushes down, and there is more of it as you go deeper.
+? How does an airbag protect you in a crash?
+= You take longer to stop, so the force is smaller
+- You stop faster, so it ends sooner :: Stopping faster makes the force bigger.
+- It makes your change in momentum zero :: You still go from moving to still. It just takes longer.
+- It makes the car stop more gently :: The airbag slows you, not the car.
+! The same change in momentum over a longer time needs a smaller force.
+? Gas in a sealed metal can is heated. What happens to the pressure?
+= It rises, because the particles hit the walls harder and more often
+- It falls, because the gas gets lighter :: No gas gets out, so its mass stays the same.
+- It stays the same, because no gas gets in :: The particles move faster, so they push harder on the walls.
+- It rises, because the particles get bigger :: Particles don't grow. They move faster.
+! Hotter particles move faster, so they hit the walls harder and more often.
+M Which of these increase your pressure on the ground?
++ Standing on one foot instead of two
++ Wearing shoes with thin heels
++ Carrying a heavy bag
+- Lying down :: Lying down spreads your weight over a bigger area.
+- Wearing snowshoes :: Snowshoes spread your weight over a bigger area.
+! Pressure goes up with a bigger force or a smaller area.
+F A parked lorry has more momentum than a moving bicycle, because it's heavier.
+! Momentum is mass × velocity. The lorry isn't moving, so its momentum is zero.

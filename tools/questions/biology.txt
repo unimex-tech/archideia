@@ -1,0 +1,360 @@
+# biology-cells | Cells
+P Match each part of a cell to its job.
+& Nucleus => Holds the DNA
+& Mitochondria => Release energy from food
+& Ribosomes => Build proteins
+& Cell membrane => Controls what goes in and out
+& Chloroplasts => Carry out photosynthesis
+! Animal cells have the first four. Green plant cells have chloroplasts too.
+? Which of these do bacteria not have?
+= A nucleus
+- A cell membrane :: All cells have a membrane.
+- DNA :: Bacteria have DNA, but it floats freely in the cell.
+- Ribosomes :: Bacteria have ribosomes, because they need to make proteins.
+! Bacteria are prokaryotes. Their DNA isn't kept inside a nucleus.
+N A cell is 0.1 mm wide. In a drawing, it's 40 mm wide. What is the magnification?
+= 400
+% 40/0.1
+- 4 :: You multiplied. Magnification is image size ÷ real size.
+- 0.0025 :: You divided the wrong way round. It's 40 ÷ 0.1.
+! Magnification = image size ÷ real size = 40 ÷ 0.1 = 400.
+? What is diffusion?
+= Particles spreading from where there are more to where there are fewer
+- Particles moving from where there are fewer to where there are more :: That's active transport, and it needs energy.
+- Water moving through a partly permeable membrane :: That's osmosis.
+- Cells dividing into two :: That's cell division.
+! It happens because particles move at random. Oxygen gets into your blood this way.
+? A plant cell is put in pure water. What happens?
+= Water moves into the cell
+- Water moves out of the cell :: That happens in very salty or sugary water.
+- Nothing moves :: The water is more dilute outside, so water moves in.
+- Sugar moves out through the cell wall :: Osmosis is about water. The membrane keeps the sugar in.
+! In osmosis, water moves from the more dilute side to the more concentrated side.
+T Active transport needs energy.
+! It moves substances from where there is less to where there is more, so the cell must use energy.
+O Put these in order, smallest first.
+> Cell
+> Tissue
+> Organ
+> Organ system
+> Organism
+! Cells make tissues, tissues make organs, organs work in systems, and systems make an organism.
+? Why don't human red blood cells have a nucleus?
+= It leaves more room to carry oxygen
+- So that they can divide faster :: Without a nucleus, they can't divide at all.
+- So that they can fight germs :: That's the job of white blood cells.
+- They never had one :: They have one while they are forming, then they lose it.
+! The space is filled with haemoglobin, which carries oxygen.
+? What does mitosis make?
+= Two identical cells
+- Four different cells :: That's meiosis, which makes egg and sperm cells.
+- Two cells with half the chromosomes :: Mitosis keeps the full number of chromosomes.
+- One bigger cell :: The cell grows first, but then it divides.
+! Mitosis is used for growth and repair, so the new cells are copies.
+M Which of these are found in plant cells but not in animal cells?
++ A cell wall
++ Chloroplasts
++ A large permanent vacuole
+- A nucleus :: Both plant and animal cells have a nucleus.
+- Mitochondria :: Both have mitochondria, because both need to release energy.
+! The wall gives support, chloroplasts make food, and the vacuole keeps the cell firm.
+
+# biology-energy | Photosynthesis and respiration
+? Which word equation shows photosynthesis?
+= Carbon dioxide + water → glucose + oxygen
+- Glucose + oxygen → carbon dioxide + water :: That's respiration, which is the reverse.
+- Carbon dioxide + oxygen → glucose + water :: Oxygen is made, not used. Water is used, not made.
+- Glucose + water → carbon dioxide + oxygen :: Glucose is what the plant makes.
+! Plants use light energy to turn carbon dioxide and water into glucose and oxygen.
+M Which of these can limit how fast a plant photosynthesises?
++ How bright the light is
++ How much carbon dioxide there is
++ The temperature
+- How much nitrogen gas is in the air :: Photosynthesis doesn't use nitrogen gas.
+- The colour of the pot :: The pot's colour isn't part of photosynthesis.
+! If any one of these is too low, it holds back the whole process.
+? Where in a plant cell does photosynthesis happen?
+= In the chloroplasts
+- In the mitochondria :: That's where most of respiration happens.
+- In the nucleus :: The nucleus holds the DNA.
+- In the vacuole :: The vacuole stores sap.
+! Chloroplasts contain chlorophyll, which takes in light.
+F Plants only respire at night.
+! Plants respire all the time, day and night. They photosynthesise only when there is light.
+? What does aerobic respiration make?
+= Carbon dioxide and water
+- Oxygen and glucose :: Those are what it uses.
+- Lactic acid :: That's made without oxygen, in hard-working muscles.
+- Ethanol and carbon dioxide :: That's what yeast makes without oxygen.
+! Glucose + oxygen → carbon dioxide + water, and energy is released.
+? You sprint, and your muscles run short of oxygen. What do they make?
+= Lactic acid
+- Ethanol :: Yeast makes ethanol. Human muscles don't.
+- Oxygen :: Respiration never makes oxygen.
+- Glucose :: Muscles use glucose here. They don't make it.
+! This is anaerobic respiration. It releases much less energy from each glucose.
+? How does carbon dioxide get into a leaf?
+= Through tiny holes called stomata
+- Through the roots :: Roots take in water and minerals.
+- Through the xylem :: Xylem carries water up from the roots.
+- Through the veins of the leaf :: Veins carry water and sugars.
+! Most stomata are on the underside of the leaf. They open and close.
+? Why do leaves look green?
+= Chlorophyll reflects green light
+- Chlorophyll absorbs mostly green light :: If it did, no green light would reach your eyes.
+- Water in the leaf is green :: Water has no colour here. The green comes from chlorophyll.
+- Glucose is green :: Glucose is white. The green comes from chlorophyll.
+! It takes in mostly red and blue light, and reflects more of the green.
+P Match each plant part to its job.
+& Xylem => Carries water up from the roots
+& Phloem => Carries sugars around the plant
+& Stomata => Let gases in and out
+& Root hairs => Take in water from the soil
+! Water goes one way in xylem. Sugars can travel up or down in phloem.
+N C₆H₁₂O₆ + ?O₂ → 6CO₂ + 6H₂O. Which number balances it?
+= 6
+% (6*2+6-6)/2
+- 9 :: The glucose already has 6 oxygen atoms. Take those away first.
+- 12 :: You need 12 oxygen atoms, and each O₂ has two.
+- 18 :: That's all the oxygen atoms on the right. The glucose brings 6, and each O₂ has two.
+! There are 18 oxygen atoms on the right. Glucose has 6, so 12 more are needed, which is 6O₂.
+
+# biology-genetics | Genetics and DNA
+? What is a gene?
+= A section of DNA with the instructions for a protein
+- A whole set of chromosomes :: One chromosome carries hundreds or thousands of genes.
+- A kind of cell :: Genes are inside cells.
+- A pair of bases :: A gene is made of many base pairs.
+! Proteins do most of the work in your cells, and genes hold the instructions for them.
+N How many chromosomes are there in a normal human body cell?
+= 46
+% 23*2
+- 23 :: That's how many are in an egg or sperm cell. It's also the number of pairs.
+- 48 :: That's for chimpanzees. Humans have 23 pairs.
+! There are 23 pairs: one of each pair from each parent.
+? B is dominant over b. One parent is Bb and the other is bb. What is the chance that a child is bb?
+= 50%
+% 100/2
+- 25% :: That's for two Bb parents.
+- 0% :: The Bb parent can pass on b as well.
+- 100% :: The Bb parent passes on B half the time.
+! The bb parent always gives b. The Bb parent gives b half the time.
+? B is dominant over b. Both parents are Bb. What is the chance that a child is bb?
+= 25%
+% 100/4
+- 50% :: That's the chance of the child being Bb.
+- 75% :: That's the chance of the child having at least one B.
+- 0% :: Both parents carry b, so a child can get two.
+! The four outcomes are BB, Bb, Bb and bb. One of the four is bb.
+? What does homozygous mean?
+= Having two copies of the same allele
+- Having two different alleles :: That's heterozygous.
+- Having only one allele :: You have two alleles for most genes, one from each parent.
+- Having a dominant allele :: BB and bb are both homozygous.
+! BB and bb are homozygous. Bb is heterozygous.
+T A person with one dominant and one recessive allele shows the dominant feature.
+! A dominant allele only needs one copy to show.
+P Match each word to its meaning.
+& Genotype => The alleles you have
+& Phenotype => The feature you can see
+& Dominant => Shows even with one copy
+& Recessive => Only shows with two copies
+! For example, Bb is a genotype, and brown eyes are a phenotype.
+? What shape is DNA?
+= A double helix
+- A single straight line :: DNA has two strands, twisted together.
+- A closed box :: DNA is a long, thin, twisted molecule.
+- A flat sheet :: DNA has two strands, twisted together.
+! It looks like a twisted ladder. The base pairs are the steps.
+O Put these in order, smallest first.
+> Base pair
+> Gene
+> Chromosome
+> Nucleus
+> Cell
+! Many base pairs make a gene, many genes sit on a chromosome, and chromosomes are inside the nucleus.
+? Which sex chromosome does a sperm cell usually carry?
+= Either X or Y
+- Always X :: Egg cells usually carry X. Half of sperm cells carry Y.
+- Always Y :: Half of sperm cells carry X.
+- Both X and Y :: Sperm cells have half the usual number of chromosomes, so they usually carry just one.
+! An X sperm usually leads to XX, and a Y sperm usually leads to XY.
+
+# biology-body | The human body
+O Put blood's journey in order, starting as it comes back from the body.
+> It enters the right side of the heart
+> It goes to the lungs and picks up oxygen
+> It enters the left side of the heart
+> It is pumped out to the body
+! Blood passes through the heart twice on each full journey.
+? Where in the lungs does oxygen pass into the blood?
+= The alveoli
+- The windpipe :: The windpipe carries air down to the lungs.
+- The bronchi :: The bronchi are tubes that carry air into each lung.
+- The diaphragm :: The diaphragm is the muscle that helps you breathe.
+! Alveoli are tiny air sacs with thin walls and a very large total surface.
+P Match each enzyme to its job.
+& Amylase => Breaks starch into sugars
+& Protease => Breaks proteins into amino acids
+& Lipase => Breaks fats into fatty acids and glycerol
+! Enzymes break big food molecules into small ones that can pass into the blood.
+? What happens to an enzyme if it gets much too hot?
+= It changes shape and stops working
+- It works faster and faster :: That's only true up to its best temperature.
+- It gets killed :: Enzymes are molecules, not living things. We say they are denatured.
+- It turns into a different enzyme :: It just loses its shape.
+! Its active site no longer fits, so it can't do its job.
+F Arteries always carry blood that is rich in oxygen.
+! The artery from the heart to the lungs carries blood that is low in oxygen. Arteries carry blood away from the heart.
+N You count 18 heartbeats in 15 seconds. What is the heart rate, in beats per minute?
+= 72 | beats per minute
+% 18*60/15
+- 270 :: You multiplied 18 by 15. There are 4 lots of 15 seconds in a minute.
+- 18 :: That's for 15 seconds. Multiply it by 4.
+! There are four lots of 15 seconds in a minute. 18 × 4 = 72.
+? What does insulin do?
+= It lowers the amount of sugar in the blood
+- It raises the amount of sugar in the blood :: That's glucagon.
+- It breaks down starch :: That's amylase, an enzyme.
+- It makes the heart beat faster :: That's adrenaline.
+! Insulin tells cells to take in glucose, and the liver stores some of it.
+M Which of these does the blood carry around the body?
++ Oxygen
++ Glucose
++ Carbon dioxide
++ Hormones
+- Undigested starch :: Starch is too big to pass into the blood. It's broken into sugars first.
+! Blood carries what cells need, takes away waste and delivers messages.
+? Which part of the blood fights infections?
+= White blood cells
+- Red blood cells :: Red blood cells carry oxygen.
+- Platelets :: Platelets help blood to clot.
+- Plasma :: Plasma is the liquid that carries everything.
+! Some white blood cells swallow germs, and others make antibodies.
+? Why are reflexes so fast?
+= The signal doesn't have to wait for the brain to decide
+- The signal doesn't use nerves :: Reflexes use nerves, and the signals travel along them quickly.
+- The muscles act by themselves :: The muscle still needs a signal from a nerve.
+- The brain thinks faster in danger :: The brain only finds out after the reflex has started.
+! Many reflexes pass through the spinal cord, so you react before you think.
+
+# biology-ecology | Ecosystems and evolution
+O Put this food chain in order, starting with the producer.
+> Grass
+> Grasshopper
+> Frog
+> Snake
+> Hawk
+! A food chain starts with a producer, and each living thing is eaten by the next.
+? What do the arrows in a food chain show?
+= Which way the energy goes
+- Who hunts whom :: The arrow points from the food to the eater, not at the prey.
+- Which animal is biggest :: Food chains don't show size.
+- Where the animals live :: Food chains don't show places.
+! Grass → rabbit means that energy passes from the grass to the rabbit.
+N Plants in a field store 5000 kJ of energy. About 10% passes to the animals that eat them. How much is that?
+= 500 | kJ
+% 5000*0.1
+- 4500 :: That's the energy that isn't passed on.
+- 50 :: That's two steps along the food chain. 10% of 5000 is 500.
+! 10% of 5000 is 500. The rest is mostly lost as heat, in waste or in parts that aren't eaten.
+? Why are decomposers important?
+= They return minerals to the soil
+- They make food from sunlight :: That's what producers do.
+- They hunt sick animals :: That's what predators do.
+- They stop plants from growing :: They help plants, by recycling minerals.
+! Bacteria and fungi break down dead things and waste, so the minerals can be used again.
+? What is natural selection?
+= Those best suited to their surroundings survive and have more young
+- Animals choose to change their bodies :: Living things can't choose their genes.
+- The strongest always win :: Being well suited can mean good hiding or needing little water, not only strength.
+- People choose which animals breed :: That's selective breeding.
+! They pass on the genes that helped them, so those features become more common.
+F Giraffes have long necks because their ancestors stretched to reach leaves.
+! Stretching doesn't change genes. Giraffes born with longer necks survived better and passed on their genes.
+M Which of these add carbon dioxide to the air?
++ Burning coal
++ Burning forests
++ Driving a petrol car
+- Growing more trees :: Trees take in carbon dioxide as they grow.
+- Photosynthesis :: Photosynthesis takes carbon dioxide out of the air.
+! Burning anything that contains carbon releases carbon dioxide.
+P Match each word to its meaning.
+& Producer => Makes its own food
+& Consumer => Gets its energy by eating
+& Decomposer => Breaks down dead things and waste
+& Habitat => The place where something lives
+! Producers are usually green plants or algae.
+? Which of these is a non-living (abiotic) factor in an ecosystem?
+= Temperature
+- Predators :: Predators are living things, so they are a biotic factor.
+- Disease-causing bacteria :: Bacteria are living things, so they are a biotic factor.
+- The number of food plants :: Plants are living things, so they are a biotic factor.
+! Other abiotic factors are light, water and wind.
+? How do bacteria become resistant to an antibiotic?
+= Resistant ones survive the antibiotic and multiply
+- People get used to the antibiotic :: The bacteria change, not the person.
+- Each bacterium learns to fight it :: Bacteria can't learn. A few already have a helpful mutation by chance.
+- The antibiotic goes bad :: The antibiotic still works on bacteria that aren't resistant.
+! This is natural selection. It's one reason to use antibiotics only when they are needed.
+
+# biology-health | Health and disease
+P Match each disease to what causes it.
+& Flu => A virus
+& Tuberculosis (TB) => Bacteria
+& Malaria => A single-celled parasite
+& Athlete's foot => A fungus
+! Things that cause disease are called pathogens.
+? Why don't antibiotics cure a cold?
+= Colds are caused by viruses
+- Colds are caused by bacteria :: Antibiotics do kill many bacteria, but a virus causes a cold.
+- The dose is too small :: No dose would work, because antibiotics don't kill viruses.
+- Colds are caused by cold weather :: Colds spread more in winter, but a virus causes them.
+! Antibiotics only work against bacteria.
+? How does a vaccine protect you?
+= It trains your immune system to recognise a germ
+- It kills germs that are already making you ill :: That's a medicine's job. A vaccine works before you get ill.
+- It gives you antibiotics :: Vaccines don't contain antibiotics to treat you. They prepare your immune system.
+- It stops germs from entering your body :: Germs can still get in, but your body fights them faster.
+! Your body makes antibodies and memory cells, so it can react quickly the next time.
+F Mosquitoes cause malaria by themselves.
+! Mosquitoes only carry it. A parasite causes malaria, and the bite of an infected mosquito passes it on.
+M Which of these help to stop germs from spreading?
++ Washing your hands with soap
++ Covering your mouth when you cough
++ Drinking clean water
+- Sharing a drink bottle :: Sharing a bottle can pass on germs in saliva.
+- Taking antibiotics when you're well :: That doesn't stop germs from spreading, and it helps resistant bacteria.
+! Germs spread through the air, by touch, and in food and water.
+? Which of these is a non-communicable disease, one that can't be caught from someone else?
+= Type 2 diabetes
+- Measles :: Measles is caused by a virus and spreads very easily.
+- Tuberculosis :: TB is caused by bacteria and spreads through the air.
+- Cholera :: Cholera is caused by bacteria and spreads in dirty water.
+! Your genes, food and exercise affect the risk of type 2 diabetes, but you can't catch it.
+? What does smoking do to the lungs?
+= It damages the alveoli, so less oxygen gets into the blood
+- It makes the lungs bigger and stronger :: Smoking damages the lungs.
+- It only affects the throat :: Smoke goes deep into the lungs and into the blood.
+- It adds more oxygen to the blood :: The carbon monoxide in smoke takes the place of oxygen.
+! It also raises the risk of lung cancer and heart disease.
+N 200 people are tested and 30 have an infection. What percentage is that?
+= 15 | %
+% 30/200*100
+- 30 :: That's the number of people. Divide it by 200, then multiply by 100.
+- 0.15 :: That's the decimal. Multiply by 100 to get a percentage.
+- 6.67 :: You divided the wrong way round. It's 30 ÷ 200.
+! 30 ÷ 200 = 0.15, which is 15%.
+O You meet the same germ twice. Put what happens in order.
+> The germ enters your body for the first time
+> White blood cells learn to make the right antibodies
+> Memory cells stay in your body
+> The germ enters again
+> Antibodies are made much faster than before
+! This is why you often don't catch the same illness twice.
+? What is the main job of carbohydrates in food?
+= To give you energy
+- To build and repair muscles :: That's mainly protein.
+- To help food move through the gut :: That's fibre.
+- To build strong bones :: That's mainly calcium and vitamin D.
+! Rice, bread, yam and pasta are rich in carbohydrates.

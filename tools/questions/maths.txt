@@ -1,0 +1,360 @@
+# maths-linear | Linear equations
+? Solve 3x + 5 = 20
+= x = 5
+% (20-5)/3
+- x = 15 :: Good start: 3x = 15. Now divide both sides by 3.
+- x = 8⅓ :: Subtract 5 from 20, don't add it. 3x = 15, so x = 5.
+- x = 12 :: You subtracted 3 at the end. 3x means 3 times x, so divide by 3.
+! Subtract 5 from both sides to get 3x = 15, then divide by 3.
+? Solve 5x − 4 = 2x + 8
+= x = 4
+% (8+4)/(5-2)
+- x = 12 :: You reached 3x = 12. Now divide both sides by 3.
+- x = 1⅓ :: Add 4 to both sides, so the right side is 8 + 4 = 12, not 8 − 4.
+- x = 2 :: Check it: 5(2) − 4 = 6, but 2(2) + 8 = 12. Both sides must match.
+! Take 2x from both sides: 3x − 4 = 8. Add 4: 3x = 12. Divide by 3.
+N Solve 4(x − 3) = 20. What is x?
+= 8
+% 20/4+3
+- 5.75 :: Multiply both parts of the bracket by 4: 4x − 12 = 20.
+- 2 :: You reached x − 3 = 5. Now add 3, don't subtract it.
+! Divide both sides by 4 to get x − 3 = 5, then add 3.
+? Solve 7 − 2x = 1
+= x = 3
+% (1-7)/-2
+- x = −3 :: Check the signs. −2x = −6, and a negative divided by a negative is positive.
+- x = 4 :: Check it: 7 − 2(4) = −1, not 1.
+- x = −4 :: Subtract 7 from both sides. 1 − 7 is −6, not 8.
+! Subtract 7 from both sides: −2x = −6. Divide by −2.
+F x + x + x is the same as x³
+! x + x + x is 3x. x³ means x × x × x.
+? Which value of x makes 2x + 1 > 9 true?
+= 5
+- 4 :: 2(4) + 1 is exactly 9. The sign > means greater than, not equal to.
+- 3 :: 2(3) + 1 = 7, which is less than 9.
+- 0 :: 2(0) + 1 = 1, which is less than 9.
+! Subtract 1, then divide by 2: x > 4. So 5 works.
+N A taxi costs $3, plus $2 for each kilometre. How far can you go for $17?
+= 7 | km
+% (17-3)/2
+- 8.5 :: Take off the $3 first. That leaves $14 for the kilometres.
+- 10 :: You added the $3. It's already part of the $17, so subtract it.
+! 17 − 3 = 14, and 14 ÷ 2 = 7.
+? x + y = 10 and x − y = 4. What are x and y?
+= x = 7 and y = 3
+% ((10+4)/2,(10-4)/2)
+- x = 3 and y = 7 :: They add to 10, but 3 − 7 is −4. Swap them.
+- x = 6 and y = 4 :: They add to 10, but 6 − 4 is 2.
+- x = 14 and y = −4 :: They add to 10, but 14 − (−4) is 18. When you add the equations you get 2x = 14, so x is 7.
+! Add the two equations: 2x = 14, so x = 7. Then y = 10 − 7 = 3.
+O Put the steps for solving 2(x + 3) = 14 in order.
+> Multiply out the bracket: 2x + 6 = 14
+> Subtract 6 from both sides: 2x = 8
+> Divide both sides by 2: x = 4
+> Check it: 2(4 + 3) = 14
+! Remove the bracket, undo the +6, undo the ×2, then check.
+M Which of these equations have the answer x = 2?
++ 3x = 6
++ x + 5 = 7
++ 10 − x = 8
+- x ÷ 2 = 4 :: For x ÷ 2 = 4, x is 8.
+- 2x + 1 = 4 :: 2(2) + 1 is 5, not 4.
+! Put 2 in place of x and see if both sides match.
+
+# maths-lines | Straight-line graphs
+? What is the gradient of the line y = 3x + 2?
+= 3
+- 2 :: 2 is where the line crosses the y-axis. The gradient is the number in front of x.
+- 3x :: The gradient is only the number in front of x, so it's 3.
+- 5 :: You don't add them. The gradient is the number in front of x.
+! In y = mx + c, m is the gradient and c is where the line crosses the y-axis.
+? Where does the line y = 2x − 5 cross the y-axis?
+= (0, −5)
+- (0, 5) :: Watch the sign. It's − 5, so the line crosses below zero.
+- (−5, 0) :: That point is on the x-axis. On the y-axis, x is always 0.
+- (0, 2) :: 2 is the gradient. Put x = 0 into the equation instead.
+! On the y-axis x is 0, so y = 2(0) − 5 = −5.
+N What is the gradient of the line through (1, 2) and (4, 11)?
+= 3
+% (11-2)/(4-1)
+- 0.33 :: You divided the wrong way round. It's the change in y ÷ the change in x.
+- 9 :: 9 is how far the line goes up. Divide it by how far it goes across, which is 3.
+! The change in y is 11 − 2 = 9 and the change in x is 4 − 1 = 3. 9 ÷ 3 = 3.
+T The lines y = 2x + 1 and y = 2x − 7 are parallel.
+! Both have a gradient of 2, so they are equally steep and never meet.
+? Which point is on the line y = 2x + 1?
+= (3, 7)
+- (3, 5) :: When x is 3, y is 2(3) + 1 = 7, not 5.
+- (7, 3) :: The x number comes first. When x is 7, y is 15.
+- (0, 2) :: When x is 0, y is 1.
+! Put x = 3 into the equation: 2(3) + 1 = 7.
+? What does a negative gradient mean?
+= The line goes down from left to right
+- The line goes up from left to right :: That's a positive gradient.
+- The line is flat :: A flat line has a gradient of 0.
+- The line is below the x-axis :: Gradient tells you about slope, not position.
+! A negative gradient means y gets smaller as x gets bigger.
+? A line is at right angles to y = 2x + 3. What is its gradient?
+= −½
+- ½ :: You need the opposite sign too: −½.
+- −2 :: Turn the number upside down as well: −½.
+- 2 :: That line would be parallel, not at right angles.
+! Two lines at right angles have gradients that multiply to −1. 2 × −½ = −1.
+N For the line y = 4x − 3, what is y when x = 5?
+= 17
+% 4*5-3
+- 23 :: You added 3. The equation says − 3.
+- 42 :: 4x means 4 × 5 = 20, not 45.
+! 4 × 5 = 20, and 20 − 3 = 17.
+P Match each line to its gradient.
+& y = 5x − 1 => 5
+& y = 1 − 5x => −5
+& y = x + 5 => 1
+& y = 5 => 0
+! The gradient is the number in front of x. With no x at all, the line is flat, so the gradient is 0.
+M Which of these lines go through the point (0, 4)?
++ y = x + 4
++ y = 4 − 3x
++ y = 4
+- y = 4x :: For y = 4x, y is 0 when x is 0.
+- x = 4 :: x = 4 is a vertical line, so x is never 0 on it.
+! Put x = 0 into each equation and see if y is 4.
+
+# maths-numbers | Fractions, percentages and ratio
+? What is ½ + ⅓?
+= ⅚
+- ⅖ :: You can't add the tops and the bottoms. Make the bottoms the same first.
+- ⅙ :: That's ½ × ⅓. To add, use sixths: 3/6 + 2/6.
+- ⅔ :: Turn both into sixths: 3/6 + 2/6 = 5/6.
+! ½ = 3/6 and ⅓ = 2/6. Together they make 5/6.
+N What is 15% of 80?
+= 12
+% 15/100*80
+- 1200 :: Percent means out of 100, so divide by 100 as well.
+- 5.33 :: You divided 80 by 15. Find 10% and 5%, then add them.
+! 10% of 80 is 8 and 5% is 4. 8 + 4 = 12.
+? A $60 coat is reduced by 20%. What does it cost now?
+= $48
+% 60*0.8
+- $12 :: That's how much you save. Take it off $60.
+- $40 :: 20% isn't $20. 20% of $60 is $12.
+- $72 :: You added the 20%. Reduced means the price goes down.
+! 20% of 60 is 12, and 60 − 12 = 48.
+? Two friends share $50 in the ratio 2 : 3. How much does each get?
+= $20 and $30
+% (50*2/5,50*3/5)
+- $25 and $25 :: That's equal shares, or 1 : 1.
+- $10 and $40 :: That's 1 : 4. There are 2 + 3 = 5 parts, so each part is $10.
+- $16.67 and $33.33 :: That's 1 : 2. Add the parts first: 2 + 3 = 5.
+! There are 5 parts, so one part is $10. 2 parts are $20 and 3 parts are $30.
+F If a price goes up by 10% and then down by 10%, it's back where it started.
+! $100 goes up to $110. 10% of $110 is $11, so it falls to $99.
+? What is ⅔ ÷ ¼?
+= 2⅔
+- ⅙ :: That's ⅔ × ¼. To divide, flip the second fraction and multiply.
+- ⅜ :: You flipped the answer. Only the second fraction flips: ⅔ × 4.
+- 1⅓ :: Flip ¼ to get 4, not 2. ⅔ × 4 = 8/3.
+! ⅔ ÷ ¼ = ⅔ × 4 = 8/3, which is 2⅔.
+N 3 pens cost $4.50. How many dollars do 7 pens cost?
+= 10.5 | dollars
+% 4.5/3*7
+- 31.5 :: That's 7 × 4.50, but $4.50 pays for 3 pens. Find the cost of one first.
+- 8.5 :: One pen costs $1.50, not $1.
+! One pen costs 4.50 ÷ 3 = 1.50. Then 7 × 1.50 = 10.50.
+O Put these numbers in order, smallest first.
+> 0.07
+> 10%
+> ¼
+> 0.3
+> ½
+! As decimals they are 0.07, 0.1, 0.25, 0.3 and 0.5.
+M Which of these are equal to ¾?
++ 75%
++ 0.75
++ 9/12
+- 3.4 :: ¾ means 3 ÷ 4, which is less than 1.
+- 4/3 :: 4/3 is upside down, and it's bigger than 1.
+! 3 ÷ 4 = 0.75, which is 75%. 9/12 becomes ¾ when you divide both numbers by 3.
+N After a 25% increase, a game costs $50. How many dollars did it cost before?
+= 40 | dollars
+% 50/1.25
+- 37.5 :: The 25% was added to the old price, not to $50. Divide 50 by 1.25.
+- 62.5 :: The old price was lower, not higher. Divide 50 by 1.25.
+! The new price is 125% of the old one, so divide by 1.25. 50 ÷ 1.25 = 40.
+
+# maths-powers | Powers and roots
+? What is 2³ × 2⁴?
+= 2⁷
+- 2¹² :: Add the powers, don't multiply them: 3 + 4 = 7.
+- 4⁷ :: The 2 stays the same. Only the powers are added.
+- 4¹² :: The 2 stays the same, and the powers are added: 3 + 4 = 7.
+! When you multiply powers of the same number, add the powers.
+? What is 5⁰?
+= 1
+- 0 :: Each time the power goes down by 1, you divide by 5: 25, 5, 1.
+- 5 :: That's 5¹.
+- It has no answer :: Any number except 0, to the power 0, is 1.
+! 5² = 25, 5¹ = 5, 5⁰ = 1. You divide by 5 each time.
+N Work out √144 + 3²
+= 21
+% 144**0.5+3**2
+- 18 :: 3² is 3 × 3 = 9, not 3 × 2.
+- 15 :: Don't forget to square the 3. 3² = 9.
+! √144 = 12 and 3² = 9. 12 + 9 = 21.
+? What is 4⁻²?
+= 1/16
+- −16 :: A minus in the power doesn't make the answer negative. It means 1 divided by 4².
+- −8 :: The power isn't a multiplication. 4⁻² means 1 ÷ 4².
+- 1/8 :: 4² is 4 × 4 = 16, not 8.
+! A negative power means 1 over: 4⁻² = 1 ÷ 4² = 1/16.
+? What is 45 000 in standard form?
+= 4.5 × 10⁴
+- 45 × 10³ :: The size is right, but the first number must be at least 1 and less than 10.
+- 4.5 × 10³ :: That's 4500. You need one more place.
+- 4.5 × 10⁻⁴ :: A negative power makes a small number, 0.00045.
+! 4.5 × 10 000 = 45 000, and 10 000 is 10⁴.
+? Simplify √50
+= 5√2
+- 25√2 :: 25 comes out of the root as √25, which is 5.
+- 2√5 :: That's √20. Look for a square number that divides into 50.
+- 10√5 :: That's about 22. √50 is a little more than 7.
+! 50 = 25 × 2, so √50 = √25 × √2 = 5√2.
+T (−3)² is equal to 9.
+! The bracket means −3 × −3, and a negative times a negative is positive.
+? Simplify (x³)²
+= x⁶
+- x⁵ :: You add powers when you multiply x³ × x². Here, multiply them.
+- x⁹ :: The power outside multiplies the 3: 3 × 2 = 6.
+- 2x³ :: The bracket is squared, not doubled.
+! (x³)² = x³ × x³ = x⁶.
+N What is the cube root of 27?
+= 3
+% 27**(1/3)
+- 9 :: 9 is 27 ÷ 3. You need a number that gives 27 when you multiply three of them.
+- 13.5 :: That's half of 27. You need a number that gives 27 when you multiply three of them.
+! 3 × 3 × 3 = 27.
+P Match each number to its standard form.
+& 3200 => 3.2 × 10³
+& 32 => 3.2 × 10¹
+& 3.2 => 3.2 × 10⁰
+& 0.032 => 3.2 × 10⁻²
+! A positive power makes the number bigger. A negative power makes it smaller.
+
+# maths-triangles | Pythagoras and trigonometry
+N A right-angled triangle has shorter sides of 6 cm and 8 cm. How long is the longest side?
+= 10 | cm
+% (6**2+8**2)**0.5
+- 14 :: You added the sides. Square them first: 36 + 64 = 100.
+- 100 :: Nearly there. Take the square root of 100.
+! 6² + 8² = 36 + 64 = 100, and √100 = 10.
+N The longest side of a right-angled triangle is 13 cm. Another side is 5 cm. How long is the third side?
+= 12 | cm
+% (13**2-5**2)**0.5
+- 13.93 :: You added the squares. You're looking for a shorter side, so subtract.
+- 144 :: Nearly there. Take the square root of 144.
+- 8 :: Square the numbers before you subtract: 169 − 25 = 144.
+! 13² − 5² = 169 − 25 = 144, and √144 = 12.
+? Which side of a right-angled triangle is the hypotenuse?
+= The side opposite the right angle
+- A side next to the right angle :: Those are the two shorter sides.
+- The shortest side :: The hypotenuse is always the longest side.
+- The side at the bottom :: It doesn't depend on how the triangle is drawn.
+! The hypotenuse is opposite the right angle, and it's always the longest side.
+? In a right-angled triangle, what is the sine of an angle?
+= Opposite ÷ hypotenuse
+- Adjacent ÷ hypotenuse :: That's the cosine.
+- Opposite ÷ adjacent :: That's the tangent.
+- Hypotenuse ÷ opposite :: That's upside down.
+! Remember SOH: Sine is Opposite over Hypotenuse.
+? In a right-angled triangle, you know an angle and its adjacent side. You want the opposite side. Which one do you use?
+= Tangent
+- Sine :: Sine uses the hypotenuse, which you don't have.
+- Cosine :: Cosine uses the adjacent side and the hypotenuse. You want the opposite side.
+- Pythagoras' theorem :: That needs two sides, and you only know one.
+! Tangent links the opposite and adjacent sides: TOA.
+N The hypotenuse is 12 cm. How long is the side opposite a 30° angle? (sin 30° = 0.5)
+= 6 | cm
+% 12*0.5
+- 24 :: You divided by 0.5. The opposite side is hypotenuse × sine.
+! sin 30° = opposite ÷ 12, so the opposite side is 12 × 0.5 = 6.
+F Pythagoras' theorem works for every triangle.
+! It only works for triangles with a right angle.
+? The opposite and adjacent sides of an angle are equal. How big is the angle?
+= 45°
+- 1° :: 1 is the tangent of the angle, not the angle itself.
+- 60° :: The tangent of 60° is about 1.73. Here it is 1.
+- 90° :: The other angle is already 90°. The two that are left add up to 90°.
+! The two shorter sides are equal, so the other two angles are equal: 90° ÷ 2 = 45°.
+M Which of these could be the sides of a right-angled triangle?
++ 3, 4 and 5
++ 5, 12 and 13
++ 8, 15 and 17
+- 4, 5 and 6 :: For 4, 5 and 6: 16 + 25 = 41, but 6² is 36.
+- 2, 3 and 4 :: For 2, 3 and 4: 4 + 9 = 13, but 4² is 16.
+! Square the two shorter sides and add them. The total must equal the longest side squared.
+O The opposite side is 3 cm and the hypotenuse is 6 cm. Put the steps for finding the angle in order.
+> Name the sides: opposite and hypotenuse
+> Choose sine, because it uses those two sides
+> Work out 3 ÷ 6 = 0.5
+> Use inverse sine: the angle is 30°
+! Name the sides, choose the ratio, divide, then use the inverse.
+
+# maths-data | Averages and probability
+N What is the mean of 4, 7, 10 and 3?
+= 6
+% (4+7+10+3)/4
+- 24 :: That's the total. Divide it by how many numbers there are.
+- 5.5 :: That's the median. For the mean, add them all and divide by 4.
+! 4 + 7 + 10 + 3 = 24, and 24 ÷ 4 = 6.
+? What is the median of 3, 9, 4, 8 and 12?
+= 8
+% sorted([3,9,4,8,12])[2]
+- 4 :: Put the numbers in order first: 3, 4, 8, 9, 12.
+- 7.2 :: That's the mean. The median is the middle number.
+- 9 :: That's the range, 12 − 3. The median is the middle number.
+! In order they are 3, 4, 8, 9, 12. The middle one is 8.
+? You roll a fair dice. What is the probability of getting more than 4?
+= ⅓
+- ½ :: 4 doesn't count, because it isn't more than 4.
+- ⅔ :: That's the probability of getting 4 or less.
+- ⅙ :: That's for one number. Both 5 and 6 are more than 4.
+! 5 and 6 work, so it's 2 out of 6, which is ⅓.
+N The probability of rain tomorrow is 0.35. What is the probability that it doesn't rain?
+= 0.65
+% 1-0.35
+- 0.35 :: That's the probability that it does rain. The two add up to 1.
+- 65 :: That's the percentage. As a probability it's 0.65, because probabilities go from 0 to 1.
+! It either rains or it doesn't, so the two add up to 1. 1 − 0.35 = 0.65.
+F You toss a fair coin and get 5 heads in a row. Tails is now more likely.
+! The coin has no memory. Each toss is still ½ for heads and ½ for tails.
+N A bag has 3 red, 5 blue and 2 green balls. What is the probability of picking red, as a decimal?
+= 0.3
+% 3/10
+- 0.43 :: Divide by all the balls, including the red ones. There are 10.
+- 3 :: A probability can't be more than 1. Divide by all 10 balls.
+! There are 10 balls and 3 are red. 3 ÷ 10 = 0.3.
+? You toss two fair coins. What is the probability of two heads?
+= ¼
+- ½ :: That's for one coin. For both, multiply: ½ × ½.
+- ⅓ :: There are four outcomes, not three: HH, HT, TH and TT.
+- ⅛ :: That's for three coins.
+! ½ × ½ = ¼.
+P Match each word to its meaning.
+& Mean => The total divided by how many there are
+& Median => The middle value, in order
+& Mode => The most common value
+& Range => The biggest minus the smallest
+! Mean, median and mode are averages. Range shows how spread out the values are.
+? One person in a group earns far more than everyone else. Which value changes least because of them?
+= The median
+- The mean :: One huge number pulls the mean up a lot.
+- The range :: The range uses the biggest value, so it changes the most.
+- The total :: The total includes that person's money, so it goes up a lot.
+! The median is the middle value, so one very big number hardly moves it.
+M Which of these can't be a probability?
++ 1.2
++ −0.5
++ 110%
+- 0 :: 0 is allowed. It means something is impossible.
+- ¾ :: ¾ is between 0 and 1, so it's allowed.
+! Probabilities go from 0 (impossible) to 1 (certain), or from 0% to 100%.
