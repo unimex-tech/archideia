@@ -1,4 +1,5 @@
 // One lesson = one file. Copy this file to add a new lesson, then list it in index.html.
+// see: the part of the notes that teaches it. alone: other wording for when the question before it isn't there.
 // q: question, a: the right answer, ok: why it is right, w: [wrong answer, prepared explanation]
 (window.LESSONS = window.LESSONS || []).push({
   id: "quadratics",
@@ -69,7 +70,7 @@
       w: [["x = 3 or x = ⅓", "The numbers are right, but the signs flip. If x + 3 = 0, then x = −3."], ["x = −9 or x = −1", "9 and 1 help you split the middle term, but they aren't the answers. Keep going to (x + 3)(3x + 1) = 0."], ["x = −3 or x = −1", "The first is right. For the second, 3x + 1 = 0 gives 3x = −1, so x = −⅓."]] },
     { id: "q6", see: 2, q: "Complete the square: x² − 4x − 1 = 0", a: "(x − 2)² = 5", ok: "x² − 4x = 1. Half of −4 is −2, and (−2)² = 4. Add 4 to both sides: 1 + 4 = 5.",
       w: [["(x − 4)² = 17", "Halve the number in front of x first. Half of −4 is −2, so the bracket is (x − 2)."], ["(x − 2)² = 1", "The bracket is right, but the 4 must be added to both sides. 1 + 4 = 5."], ["(x + 2)² = 5", "Watch the sign. Half of −4 is −2, so the bracket is (x − 2)."]] },
-    { id: "q7", see: 2, q: "Now finish it: solve (x − 2)² = 5", a: "x = 2 ± √5", ok: "Take the square root of both sides, with ±. Then add 2 to both sides.",
+    { id: "q7", see: 2, q: "Now finish it: solve (x − 2)² = 5", alone: "Solve (x − 2)² = 5", a: "x = 2 ± √5", ok: "Take the square root of both sides, with ±. Then add 2 to both sides.",
       w: [["x = −2 ± √5", "Move the −2 by adding 2 to both sides, so it becomes +2."], ["x = 2 + √5 only", "Every positive number has two square roots, so you need ±."], ["x = 2 ± 5", "Take the square root of 5 as well: √5, which is about 2.24."]] },
     { id: "q8", see: 3, q: "Solve 2x² + 5x − 1 = 0 to 2 decimal places", a: "x ≈ 0.19 or x ≈ −2.69", ok: "b² − 4ac = 25 + 8 = 33. So x = (−5 ± √33) ÷ 4.",
       w: [["x ≈ −0.19 or x ≈ 2.69", "The formula starts with −b. Here b is 5, so the top begins with −5."], ["x ≈ −0.22 or x ≈ −2.28", "Check the signs under the root. c is −1, so −4(2)(−1) is +8, and 25 + 8 = 33."], ["x ≈ 0.37 or x ≈ −5.37", "You divided by a. The formula divides by 2a, which is 4."]] },

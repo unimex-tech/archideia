@@ -107,6 +107,14 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
 .mix{border-radius:22px;padding:28px 24px;margin:22px 0 38px;display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center;background:radial-gradient(60% 150% at 8% 0,#1746b8,#0000),radial-gradient(50% 150% at 40% 110%,#5b33ad,#0000),radial-gradient(50% 150% at 72% -10%,#0c7370,#0000),radial-gradient(45% 150% at 102% 100%,#98295f,#0000),#0f1426}.mix h2{font-size:30px}.mix p{margin:8px 0 0}
 .sets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:6px 32px}
 .set{padding:10px 0;display:grid;grid-template-columns:104px minmax(0,1fr);gap:2px 16px;align-items:center;color:var(--ink);text-decoration:none}.set svg{width:104px;height:72px;grid-row:span 2;border-radius:12px;background:linear-gradient(150deg,var(--a),var(--b));padding:6px}.set b{align-self:end;line-height:1.3;font-weight:600;font-size:18px}.set span{align-self:start;font-size:15px;color:var(--soft)}.set:hover b{color:var(--gold)}
+.mix.ex{margin-top:-18px;background:radial-gradient(120% 190% at 0 0,#6e4f16,#0000 72%),#0f1426}.mix.lead{margin:24px 0 34px}
+button.set{background:none;border-radius:12px;text-align:left;justify-content:stretch;justify-items:start;font:inherit;width:100%}button.set:hover{background:none}
+.tick{display:flex;gap:12px;align-items:center;min-height:48px;cursor:pointer}.tick input{appearance:none;width:26px;height:26px;padding:0;flex:none;margin:0;border:2px solid #4a5478;border-radius:8px;background:var(--deep);cursor:pointer}.tick input:checked{border-color:var(--gold);background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2305070f' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/20px no-repeat}
+#v-exam .slim{max-width:760px;padding-top:calc(18px + var(--st))}.etop{justify-content:space-between;margin-bottom:26px}.etop b{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}.etop .low{color:var(--coral)}.etop .btn2{width:auto;padding:12px 18px;border-radius:99px}
+.eq1{font:500 clamp(28px,5vw,40px)/1.22 "STIX Two Text",Georgia,serif;letter-spacing:0;margin:0 0 26px;outline:0}.opts button[aria-pressed=true]{border-color:var(--gold);background:#2b2616}
+.enav{margin-top:26px;justify-content:space-between}.enav div{display:flex;gap:12px}
+.nos{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;margin:22px 0 28px}.nos button{flex-direction:column;gap:2px;border-radius:14px;padding:12px 6px;font-size:20px;background:none;border:2px solid var(--line)}.nos button span{font-size:13px;font-weight:500;color:var(--soft)}.nos .has{background:var(--field);border-color:#0000}.nos .flag{border-color:var(--gold)}.nos .flag span{color:var(--gold)}
+.fix{border-top:1px solid var(--line);padding:18px 0;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}.fix p{margin:4px 0 0}.fix>div:first-child{flex:1 1 320px}
 #v-quiz .wrap{max-width:760px;padding-top:calc(18px + var(--st))}
 .qtop{display:flex;align-items:center;gap:16px;margin-bottom:30px}.qtop button{width:46px;padding:0;border-radius:50%;flex:none}.bar{flex:1;height:5px;border-radius:9px;background:var(--field);overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;background:var(--gold);transition:width .3s}
 #q{font:500 clamp(28px,5vw,40px)/1.22 "STIX Two Text",Georgia,serif;letter-spacing:0;margin:0 0 26px;outline:0}
@@ -119,7 +127,7 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
 .note{border-top:1px solid var(--line);padding:22px 0;margin-top:22px}.note+.note{margin-top:0}.note input{font-weight:600;font-size:20px;margin-bottom:10px}.note textarea{min-height:130px;resize:vertical;margin-bottom:12px}
 .install{margin-top:40px;background:var(--deep);border-radius:18px;padding:20px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}.install>div:first-child{flex:1 1 300px}.install h2{font-size:22px;margin:0 0 6px}.install p,.install ol{margin:0;color:var(--soft)}.install ol{padding-left:20px;margin-top:8px}
 .nonet{height:100%;min-height:200px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:20px}.nonet p{margin:0;max-width:34ch}
-#undo{position:fixed;left:50%;bottom:calc(92px + var(--sb));transform:translateX(-50%);background:var(--ink);color:#05070f;border-radius:99px;padding:8px 8px 8px 20px;gap:14px;flex-wrap:nowrap;z-index:9}#undo button{color:#fff}
+#lost,#undo{width:max-content;max-width:calc(100% - 24px);position:fixed;left:50%;bottom:calc(92px + var(--sb));transform:translateX(-50%);background:var(--ink);color:#05070f;border-radius:99px;padding:8px 8px 8px 20px;gap:14px;flex-wrap:nowrap;z-index:9}#lost button,#undo button{color:#fff;white-space:nowrap}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 40px}.nums b{display:block;font-size:clamp(46px,10vw,88px);line-height:1;font-weight:700;letter-spacing:-.03em}.nums div:first-child b{color:var(--gold)}.nums span{font-size:15px;line-height:1.3;display:block;color:var(--soft);margin-top:6px}
 .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;max-width:520px;margin:4px 0 40px;text-align:center;font-size:14px;color:var(--soft)}.week i{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:var(--deep);margin-bottom:6px}.week .on i{background:var(--gold);color:#05070f}
 .meter{margin:18px 0;max-width:680px}.meter div{display:flex;justify-content:space-between;gap:12px;margin-bottom:8px}.meter b{font-weight:500}.meter u{display:block;height:6px;border-radius:9px;background:var(--field);overflow:hidden}.meter u i{display:block;height:100%;border-radius:9px}
@@ -198,6 +206,7 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
 <section id="v-practise" hidden><div class="wrap">
   <h1>Practise</h1>
   <div class="mix"><div><h2>Mixed practice</h2><p>10 questions from all four subjects, different each time.</p></div><button class="main" id="mixGo">Start mixed practice</button></div>
+  <div class="mix ex" id="examCard"></div>
   <h2>Choose a set</h2><div class="sets" id="sets"></div>
 </div></section>
 <section id="v-quiz" hidden><div class="wrap">
@@ -205,6 +214,8 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
   <div id="play"><p id="dare" hidden></p><p class="soft" id="count" style="margin-bottom:8px"></p><h1 id="q" tabindex="-1"></h1><div class="opts" id="opts"></div><div id="why" aria-live="polite" hidden></div></div>
   <div id="done" hidden></div>
 </div></section>
+
+<section id="v-exam" hidden><div class="wrap" id="exam"></div><p id="examSay" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0"></p></section>
 
 <section id="v-notes" hidden><div class="wrap" style="max-width:860px">
   <h1>My notes</h1><p class="soft" style="margin:14px 0 20px">Your notes stay on this device. Clearing your browser deletes them, so keep a copy of anything important.</p>
@@ -214,17 +225,19 @@ aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;bo
   <h1>My progress</h1><div class="nums" id="nums"></div>
   <h2>This week</h2><div class="week" id="week"></div>
   <h2>Right answers by subject</h2><div id="meters"></div>
+  <div id="examLog"></div>
   <h2 style="margin-top:40px">Best scores</h2><div id="bests"></div>
   <div class="install" data-install="progress" hidden></div>
   <p class="soft" style="margin-top:36px;font-size:15px">Your progress is kept on this device only. ARCHIDEIA: Where Knowledge Meets Possibility.</p>
 </div></section>
 <dialog id="clip" aria-labelledby="clipT"><div class="row"><b id="clipT"></b><button id="clipX">Close</button></div><div id="clipV"></div></dialog>
+<div id="lost" class="row" role="status" hidden><span>Part of the app didn't load.</span><button onclick="location.reload()">Try again</button></div>
 <div id="undo" class="row" role="status" hidden><span>Note deleted</span><button id="undoGo">Undo</button></div>
 </main>
 
-<script src="videos.js"></script>
-<script src="lessons/quadratics.js"></script>
-<script src="lessons/warmups.js"></script>
+<script src="videos.js" onerror="window.MISSING=1"></script>
+<script src="lessons/quadratics.js" onerror="window.MISSING=1"></script>
+<script src="lessons/warmups.js" onerror="window.MISSING=1"></script>
 <script>
 {
 // The address used in "Challenge a friend" links. Empty means: the address the app is open at.
@@ -252,7 +265,7 @@ const L = SUBS.flatMap(s => TOPICS[s].map(t => {
 const dated = l => (VIDS.find(v => v.id === l.youtube) || {}).date || "", newest = () => L.slice().sort((a,b) => dated(b).localeCompare(dated(a)))[0];
 const clock = s => Math.floor(s/60) + ":" + String(s%60).padStart(2,"0"), pic = s => `<svg viewBox="0 0 200 130" aria-hidden="true"><use href="#${s}"/></svg>`;
 const day = (d = new Date()) => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
-let S = {lessonNotes:{}, notes:[], best:{}, wrong:{}, quiz:null, days:[], stats:{}, last:null, today:null, watch:{}};
+let S = {lessonNotes:{}, notes:[], best:{}, wrong:{}, quiz:null, days:[], stats:{}, last:null, today:null, watch:{}, exam:null, exams:[]};
 try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); return true; } catch (e) { return false; } };
 const lessonOf = t => L.find(l => l.title === t);
@@ -298,12 +311,14 @@ function home() {
   $("hero").className = "hero " + l.subject;
   $("hero").innerHTML = `${ART[l.subject]}<div class="wrap"><h1>${esc(l.title)}</h1><p>${going ? "" : !last ? "Newest lesson. " : l === last ? "" : "Your next lesson. "}${l.subject}, ${length(l).toLowerCase()}</p>${going ? `<div class="seen"><i style="width:${w0.d ? w0.t/w0.d*100 : 0}%"></i></div>` : ""}<a class="btn main" href="#${l.id}">${PLAY}${going ? "Continue from " + clock(w0.t) : l === last ? "Open the lesson" : "Start the lesson"}</a></div>`;
   clips("homeClips", VIDS.filter(v => v.short).slice(0,10));
-  const id = todayId(), t = qOf("", id), done = S.today && S.today.d === day();
-  $("day").innerHTML = `<div><h2>Question of the day</h2><p class="big">${math(t.q.q)}</p></div>${done ? `<p>${S.today.ok ? "You got it right." : "You answered it. You can try it again below."} A new one comes tomorrow.</p>` : `<div class="ask">${mix([0,1,2,3]).map(k => `<button data-k="${k}">${math(k ? t.q.w[k-1][0] : t.q.a)}</button>`).join("")}</div>`}`;
+  const id = todayId(), t = id && qOf("", id), done = S.today && S.today.d === day();
+  $("day").hidden = !t;
+  if (t) $("day").innerHTML = `<div><h2>Question of the day</h2><p class="big">${words(t.q, true)}</p></div>${done ? `<p>${S.today.ok ? "You got it right." : "You answered it. You can try it again below."} A new one comes tomorrow.</p>` : `<div class="ask">${mix([0,1,2,3]).map(k => `<button data-k="${k}">${math(k ? t.q.w[k-1][0] : t.q.a)}</button>`).join("")}</div>`}`;
   $("day").onclick = e => { const b = e.target.closest("[data-k]"); if (b) { early = +b.dataset.k; begin("today", [id], "home"); } };
   const w = missed(); $("again").hidden = !w.length;
   if (w.length) { $("again").firstElementChild.innerHTML = `<b>${w.length === 1 ? "1 question" : w.length + " questions"} to try again</b>`; $("againGo").textContent = w.length === 1 ? "Try it again" : "Try them again"; $("againGo").onclick = () => begin("again", w.slice(0,10), "home"); }
 }
+const words = (q, solo) => math(solo && q.alone || q.q);
 const missed = () => DECKS.flatMap(d => (S.wrong[d.id] || []).filter(i => d.quiz.some(q => q.id === i)).map(i => d.id + ":" + i));
 $("find").oninput = e => {
   const v = e.target.value.trim().toLowerCase(), r = []; $("hits").hidden = !v; if (!v) return;
@@ -431,6 +446,7 @@ $("mine").oninput = e => { S.lessonNotes[cur.id] = e.target.value; $("saved").te
 
 // ---------- practise
 function practise() {
+  examCard();
   $("sets").innerHTML = DECKS.map(d => `<a class="set ${d.subject}" href="#${d.id}-practice">${pic(d.subject)}<b>${esc(d.title)}</b><span>${d.quiz.length} questions${S.best[d.id] != null ? `, best ${S.best[d.id]}` : ""}</span></a>`).join("");
 }
 const mix = a => { a = a.slice(); for (let i = a.length-1; i > 0; i--) { const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; };
@@ -451,7 +467,7 @@ function quiz(id) {
   $("dare").hidden = dare == null; if (dare != null) $("dare").textContent = `A friend scored ${dare} out of ${D.quiz.length}. Can you beat that?`;
   const {q, D:own} = qOf(id, Z.ids[Z.at]), all = [[q.a,q.ok], ...q.w];
   $("count").textContent = Z.ids.length === 1 ? title : `${title}: question ${Z.at+1} of ${Z.ids.length}`;
-  $("q").innerHTML = math(q.q);
+  $("q").innerHTML = words(q, !D);
   $("opts").innerHTML = Z.opts[Z.at].map(k => `<button data-k="${k}"${Z.pick != null ? " disabled" : ""} class="${Z.pick == null ? "" : k === 0 ? "good" : k === Z.pick ? "bad" : ""}"><span>${math(all[k][0])}</span>${Z.pick == null ? "" : k === 0 ? "<em>Right answer</em>" : k === Z.pick ? "<em>Your answer</em>" : ""}</button>`).join("");
   $("why").hidden = Z.pick == null;
   if (Z.pick != null) {
@@ -473,11 +489,123 @@ function result(id, D, title) {
   $("done").innerHTML = `<p class="soft" style="margin:0">${esc(title)}</p><p class="score">${Z.right}/${n}</p><h2>${Z.right === n ? "Every one right. Well done." : Z.right >= n*.7 ? "Strong work. A little more practice will finish it." : "Good start. Read the explanations, then try again."}</h2>
     ${dare != null && D ? `<p style="margin-top:12px">${Z.right > dare ? `You beat your friend's ${dare}.` : Z.right === dare ? `You tied with your friend's ${dare}.` : `Your friend scored ${dare}. Have another go.`}</p>` : ""}
     <div class="row" style="margin:22px 0 30px">${Z.miss.length ? `<button class="main" id="re">Try the ones I missed</button>` : ""}${id === "again" ? "" : `<button id="all"${Z.miss.length ? "" : ` class="main"`}>${D ? "Start all questions again" : "Another mix"}</button>`}${D && n === D.quiz.length ? `<button id="ch">Challenge a friend</button>` : ""}<button id="fin">Finish</button></div>
-    ${Z.miss.length ? `<h3 style="margin-bottom:14px">What to look at again</h3>` + Z.miss.map(([i,k]) => { const {q} = qOf(id,i); return `<div class="miss"><p class="m" style="font-size:20px">${math(q.q)}</p><p>Answer: <b class="m" style="color:var(--green);font-size:19px">${math(q.a)}</b></p><p class="soft">${math(q.w[k-1][1])}</p></div>`; }).join("") : ""}`;
+    ${Z.miss.length ? `<h3 style="margin-bottom:14px">What to look at again</h3>` + Z.miss.map(([i,k]) => { const {q} = qOf(id,i); return `<div class="miss"><p class="m" style="font-size:20px">${words(q, !D)}</p><p>Answer: <b class="m" style="color:var(--green);font-size:19px">${math(q.a)}</b></p><p class="soft">${math(q.w[k-1][1])}</p></div>`; }).join("") : ""}`;
   if ($("re")) $("re").onclick = () => begin("again", Z.miss.map(m => m[0].includes(":") ? m[0] : id + ":" + m[0]), from);
   if ($("all")) $("all").onclick = () => { start(id); quiz(id); scrollTo(0,0); };
   if ($("ch")) $("ch").onclick = e => copy(`I scored ${Z.right} out of ${n} on ${title} at ARCHIDEIA. Can you beat me?${link ? " " + link + "#challenge-" + id + "-" + Z.right : ""}`, e.target);
   $("fin").onclick = () => { S.quiz = null; save(); location.hash = from; };
+}
+
+// ---------- exam mode
+// The clock is an end time, not a counter, so it stays right when the phone sleeps or the app is closed.
+// S.exam: {sub, ids, opts, picks, flags, at, look, from, end, done, late, used}. S.exams keeps the last 50 results.
+const ALL = "All subjects", secs = D => D.subject === "Maths" ? 90 : 60;
+const deckOf = i => DECKS.find(d => d.id === i.split(":")[0]);
+const minutes = (ids, extra) => { const m = Math.ceil(ids.reduce((a,i) => a + secs(deckOf(i)), 0) / 300) * 5; return Math.ceil(m * (extra ? 1.25 : 1)); };
+// Questions keep the order of their lesson, because some follow on from the one before.
+function paper(sub) {
+  const pick = (s, n) => { const all = DECKS.filter(d => d.subject === s).flatMap(d => d.quiz.map(q => d.id + ":" + q.id)), on = new Set(mix(all).slice(0, n)); return all.filter(i => on.has(i)); };
+  return sub === ALL ? SUBS.flatMap(s => pick(s, 5)) : pick(sub, 20);
+}
+const left = () => Math.max(0, S.exam.end - Date.now()), running = () => S.exam && !S.exam.done;
+if (S.exam && !(Array.isArray(S.exam.ids) && S.exam.ids.length && S.exam.ids.every(i => qOf("", i)))) S.exam = null;
+let extra = false, ticker = 0;
+function tick() {
+  clearInterval(ticker); if (!running()) return;
+  const step = () => {
+    if (!running()) return clearInterval(ticker);
+    const ms = left(), s = Math.ceil(ms/1000);
+    if (!ms) { finish(true); if (shown === "exam") { exam(); scrollTo(0,0); } else if (shown === "practise") practise(); else if (shown === "progress") progress(); return; }
+    document.querySelectorAll("[data-clock]").forEach(e => { e.textContent = clock(s); e.classList.toggle("low", s <= 60); });
+    if (shown === "exam" && (s === 300 || s === 60)) $("examSay").textContent = s === 60 ? "1 minute left" : "5 minutes left";
+  };
+  ticker = setInterval(step, 1000); step();
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });
+function beginExam(sub) {
+  const ids = paper(sub), now = Date.now();
+  S.exam = {sub, ids, opts:ids.map(() => mix([0,1,2,3])), picks:ids.map(() => null), flags:ids.map(() => false), at:0, look:false, from:now, end:now + minutes(ids, extra)*60000, done:false};
+  $("examSay").textContent = ""; save(); exam(); scrollTo(0,0); tick();
+}
+function finish(late) {
+  const E = S.exam; clearInterval(ticker); E.done = true; E.late = !!late; E.used = Math.min(Date.now(), E.end) - E.from;
+  if (E.picks.some(p => p != null)) {
+    E.ids.forEach((i,n) => {
+      const {q, D} = qOf("", i), p = E.picks[n], w = new Set(S.wrong[D.id] || []);
+      if (p != null) { const st = S.stats[D.subject] = S.stats[D.subject] || {n:0, r:0}; st.n++; if (p === 0) st.r++; }
+      p === 0 ? w.delete(q.id) : w.add(q.id); S.wrong[D.id] = [...w];
+    });
+    S.exams = [{d:day(new Date(E.from)), sub:E.sub, r:E.picks.filter(p => p === 0).length, n:E.ids.length, m:Math.max(1, Math.round(E.used/60000))}, ...S.exams].slice(0,50);
+  }
+  save();
+}
+function examCard() {
+  const on = running();
+  $("examCard").innerHTML = on ? `<div><h2>Your exam is still open</h2><p>${S.exam.sub}, <b data-clock></b> left. The clock keeps running.</p></div><div class="row"><a class="btn main" href="#exam">Continue</a><button id="examStop">Stop exam</button></div>`
+    : `<div><h2>Exam mode</h2><p>Timed questions and no hints. Then your score, and what to revise.</p></div><a class="btn main" href="#exam" id="examNew">Choose an exam</a>`;
+  if (on) { $("examStop").onclick = e => { const b = e.target; if (b.dataset.sure) { S.exam = null; clearInterval(ticker); save(); examCard(); } else { b.dataset.sure = 1; b.textContent = "Stop without a score?"; } }; tick(); }
+  else $("examNew").onclick = () => { S.exam = null; save(); };
+}
+function exam() {
+  if (running() && !left()) finish(true);
+  const E = S.exam, box = $("exam"); document.body.classList.toggle("focus", !!running()); box.classList.toggle("slim", !!E);
+  if (!E) return examSetup(box);
+  if (E.done) return examResult(box);
+  const top = side => `<div class="qtop etop"><button id="xOut" aria-label="Leave the exam. The clock keeps running."><svg class="i" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><b data-clock role="timer" aria-label="Time left"></b>${side}</div>`;
+  const wire = () => { $("xOut").onclick = () => location.hash = "practise"; tick(); }, go = f => { f(); save(); exam(); scrollTo(0,0); const h = box.querySelector("[tabindex]"); if (h) h.focus({preventScroll:true}); };
+  if (E.look) {
+    const no = E.picks.filter(p => p == null).length;
+    box.innerHTML = top("<span></span>") + `<h1 tabindex="-1" style="outline:0">Check your answers</h1><p style="margin-top:14px">${no ? `${no === 1 ? "1 question has" : no + " questions have"} no answer yet. A guess is better than a gap.` : "You've answered every question."} Tap a number to go back to it.</p>
+      <div class="nos">${E.ids.map((_,n) => { const f = E.flags[n], a = E.picks[n] != null; return `<button data-n="${n}" class="${a ? "has" : ""}${f ? " flag" : ""}">${n+1}<span>${f ? "Check" : a ? "Answered" : "No answer"}</span></button>`; }).join("")}</div>
+      <div class="row"><button class="main" id="xEnd">Finish the exam</button><button id="xBack">Back to question ${E.at+1}</button></div>`;
+    box.querySelector(".nos").onclick = e => { const b = e.target.closest("[data-n]"); if (b) go(() => { E.at = +b.dataset.n; E.look = false; }); };
+    $("xEnd").onclick = () => go(() => finish(false)); $("xBack").onclick = () => go(() => E.look = false);
+    return wire();
+  }
+  const n = E.at, {q} = qOf("", E.ids[n]), all = [q.a, ...q.w.map(w => w[0])], last = n+1 === E.ids.length;
+  box.innerHTML = top(`<button class="btn2" id="xLook">All questions</button>`) + `<p class="soft" style="margin-bottom:8px">Question ${n+1} of ${E.ids.length}</p><h1 class="eq1" tabindex="-1">${words(q, n === 0 || !follows(E.ids[n-1], E.ids[n]))}</h1>
+    <div class="opts">${E.opts[n].map(k => `<button data-k="${k}" aria-pressed="${E.picks[n] === k}"><span>${math(all[k])}</span></button>`).join("")}</div>
+    <label class="tick" style="margin-top:16px"><input type="checkbox" id="xFlag"${E.flags[n] ? " checked" : ""}>Check this one again later</label>
+    <div class="row enav"><button id="xPrev"${n ? "" : " disabled style='visibility:hidden'"}>Back</button><button class="main" id="xNext">${last ? "Check my answers" : "Next question"}</button></div>`;
+  box.querySelector(".opts").onclick = e => { const b = e.target.closest("[data-k]"); if (!b || !running()) return; const k = +b.dataset.k; E.picks[n] = E.picks[n] === k ? null : k; active(); save(); box.querySelectorAll("[data-k]").forEach(x => x.setAttribute("aria-pressed", +x.dataset.k === E.picks[n])); };
+  $("xFlag").onchange = e => { E.flags[n] = e.target.checked; save(); };
+  $("xPrev").onclick = () => go(() => E.at--); $("xLook").onclick = () => go(() => E.look = true);
+  $("xNext").onclick = () => go(() => last ? E.look = true : E.at++);
+  wire();
+}
+const follows = (a, b) => { const [d,i] = b.split(":"), q = deckOf(b).quiz; return a === d + ":" + (q[q.findIndex(x => x.id === i) - 1] || {}).id; };
+function examSetup(box) {
+  const sets = [ALL, ...SUBS].map(s => ({s, ids:paper(s)})).filter(x => x.ids.length);
+  const draw = () => {
+    const about = x => `${x.ids.length} questions, ${minutes(x.ids, extra)} minutes`;
+    const what = s => { const t = DECKS.filter(d => d.subject === s); return t.some(d => d.notes) ? t.filter(d => d.notes).map(d => d.title).join(", ") : "The basics"; };
+    box.innerHTML = `<h1>Exam mode</h1><p style="margin-top:14px">You can change your answers until you finish. The clock starts as soon as you choose, and it keeps running if you leave. Have paper ready, and a calculator for maths.</p>
+      <label class="tick"><input type="checkbox" id="xMore"${extra ? " checked" : ""}>Give me 25% extra time</label>
+      <div class="mix lead"><div><h2>${ALL}</h2><p>${about(sets[0])}</p></div><button class="main" data-s="${ALL}">Start this exam</button></div>
+      <h2>Or choose one subject</h2><div class="sets" style="margin-top:12px">${sets.slice(1).map(x => `<button class="set ${x.s}" data-s="${x.s}">${pic(x.s)}<b>${x.s}</b><span>${esc(what(x.s))}. ${about(x)}</span></button>`).join("")}</div>`;
+    $("xMore").onchange = e => { extra = e.target.checked; draw(); $("xMore").focus(); };
+    box.onclick = e => { const b = e.target.closest("[data-s]"); if (b && !S.exam) beginExam(b.dataset.s); };
+  };
+  draw();
+}
+function examResult(box) {
+  const E = S.exam, n = E.ids.length, r = E.picks.filter(p => p === 0).length, no = E.picks.filter(p => p == null).length, m = Math.max(1, Math.round(E.used/60000));
+  const rows = E.ids.map((i,x) => ({i, x, p:E.picks[x], ...qOf("", i)})), topics = [];
+  rows.filter(o => o.p !== 0).forEach(o => {
+    const note = o.D.notes && o.q.see != null ? o.D.notes[o.q.see] : null, t = note ? note.h : o.q.topic || o.D.title;
+    let g = topics.find(g => g.t === t); if (!g) topics.push(g = {t, sub:o.D.subject, D:o.D, see:note ? o.q.see : null, ok:o.q.ok, n:0}); g.n++;
+  });
+  topics.sort((a,b) => b.n - a.n);
+  const bars = E.sub === ALL ? SUBS.map(s => { const g = rows.filter(o => o.D.subject === s), k = g.filter(o => o.p === 0).length; return g.length ? `<div class="meter"><div><b>${s}</b><span class="soft">${k} of ${g.length}</span></div><u><i style="width:${k/g.length*100}%;background:${HUE[s]}"></i></u></div>` : ""; }).join("") : "";
+  box.innerHTML = `<p class="soft" style="margin:0">Exam: ${E.sub}</p><p class="score">${r}/${n}</p><h1 tabindex="-1" style="outline:0;font-size:23px;letter-spacing:-.01em;font-weight:600">${E.late ? "Time is up." : `Finished in ${m} ${m === 1 ? "minute" : "minutes"}.`} You got ${Math.round(r/n*100)}%.</h1>${no ? `<p style="margin-top:12px">${no === 1 ? "1 question was" : no + " questions were"} left without an answer.</p>` : ""}
+    <div class="row" style="margin:22px 0 34px">${r < n ? `<button class="main" id="xRe">Practise the ones I missed</button>` : ""}<button id="xNew"${r < n ? "" : ` class="main"`}>Take another exam</button><button id="xFin">Finish</button></div>
+    ${bars ? `<h2>By subject</h2>${bars}` : ""}
+    <h2 style="margin:36px 0 14px">What to revise</h2>${topics.length ? topics.map((g,x) => `<div class="fix"><div><h3>${esc(g.t)}</h3><p class="soft">${E.sub === ALL ? g.sub + ". " : ""}${g.n === 1 ? "1 question" : g.n + " questions"} to work on${g.see == null ? ". " + math(g.ok) : ""}</p></div>${g.see != null ? `<button data-see="${x}">Read the notes</button>` : ""}</div>`).join("") : `<p>Nothing this time. Every answer was right.</p>`}
+    <h2 style="margin:40px 0 14px">Every question</h2>${rows.map(o => `<div class="miss"><p class="soft">Question ${o.x+1}: <b style="color:var(--${o.p === 0 ? "green" : "coral"})">${o.p === 0 ? "right" : o.p == null ? "no answer" : "wrong"}</b></p><p class="m" style="font-size:20px">${words(o.q, true)}</p>${o.p ? `<p>You chose: <b class="m" style="font-size:19px">${math(o.q.w[o.p-1][0])}</b></p>` : ""}<p>Answer: <b class="m" style="color:var(--green);font-size:19px">${math(o.q.a)}</b></p>${o.p ? `<p class="soft">${math(o.q.w[o.p-1][1])}</p>` : ""}<p class="soft">${math(o.q.ok)}</p></div>`).join("")}`;
+  if ($("xRe")) $("xRe").onclick = () => begin("again", rows.filter(o => o.p !== 0).map(o => o.i), "exam");
+  $("xNew").onclick = () => { S.exam = null; save(); exam(); scrollTo(0,0); };
+  $("xFin").onclick = () => { S.exam = null; save(); location.hash = "practise"; };
+  box.onclick = e => { const b = e.target.closest("[data-see]"); if (b) { const g = topics[b.dataset.see]; jump = g.see; location.hash = g.D.id; } };
 }
 
 // ---------- my notes
@@ -512,6 +640,7 @@ function progress() {
   const d = new Date(); d.setDate(d.getDate() - 6);
   $("week").innerHTML = Array.from({length:7}, () => { const on = S.days.includes(day(d)), n = d.toLocaleDateString("en",{weekday:"short"}); d.setDate(d.getDate()+1); return `<div class="${on ? "on" : ""}"><i>${on ? `<svg class="i" role="img" aria-label="Studied"><path d="M6 12.5l4 4 8-9"/></svg>` : ""}</i>${n}</div>`; }).join("");
   $("meters").innerHTML = SUBS.map(s => { const x = S.stats[s] || {n:0,r:0}; return `<div class="meter"><div><b>${s}</b><span class="soft">${x.n ? `${x.r} of ${x.n}` : "Not started"}</span></div><u><i style="width:${x.n ? x.r/x.n*100 : 0}%;background:${HUE[s]}"></i></u></div>`; }).join("");
+  $("examLog").innerHTML = S.exams.length ? `<h2 style="margin:40px 0 6px">Exams</h2>` + S.exams.slice(0,5).map(x => { const w = new Date(x.d + "T12:00").toLocaleDateString("en",{day:"numeric",month:"short"}); return `<div class="meter"><div><b>${esc(x.sub)}</b><span class="soft">${x.r} of ${x.n}, ${w}</span></div><u><i style="width:${x.r/x.n*100}%;background:var(--gold)"></i></u></div>`; }).join("") : "";
   const b = DECKS.filter(x => S.best[x.id] != null);
   $("bests").innerHTML = b.length ? `<div class="sets" style="margin:0">` + b.map(x => `<a class="set ${x.subject}" href="#${x.id}-practice">${pic(x.subject)}<b>${esc(x.title)}</b><span>${S.best[x.id]} out of ${x.quiz.length}</span></a>`).join("") + "</div>" : `<p class="soft">Finish a practice set and your best score appears here.</p>`;
 }
@@ -540,7 +669,7 @@ if (location.protocol === "https:" && !inClaude && navigator.serviceWorker) navi
 if (installed && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
 // ---------- moving between screens
-const VIEWS = ["home","learn","subject","lesson","practise","quiz","notes","progress"], TAB = {home:0, learn:1, subject:1, lesson:1, practise:2, notes:3, progress:4};
+const VIEWS = ["home","learn","subject","lesson","practise","quiz","exam","notes","progress"], TAB = {home:0, learn:1, subject:1, lesson:1, practise:2, exam:2, notes:3, progress:4};
 let shown = "";
 function route() {
   const h = location.hash.slice(1), c = h.match(/^challenge-(.+)-(\d+)$/); let v = "home", arg = null;
@@ -548,17 +677,18 @@ function route() {
   else if (h.endsWith("-practice") && (DECKS.some(x => x.id === h.slice(0,-9)) || SPECIAL[h.slice(0,-9)])) { arg = h.slice(0,-9); v = "quiz"; if (shown !== "quiz" && ["lesson","practise","progress"].includes(shown)) { from = shown === "lesson" ? cur.id : shown; dare = null; } if (S.quiz && S.quiz.at >= S.quiz.ids.length && shown !== "quiz") S.quiz = null; }
   else if (arg = L.find(x => x.id === h)) v = "lesson";
   else if (arg = SUBS.find(s => s.toLowerCase() === h)) v = "subject";
-  else if (["learn","practise","notes","progress"].includes(h)) v = h;
+  else if (["learn","practise","exam","notes","progress"].includes(h)) v = h;
   else if (h === "search") v = "learn";
   if (v !== "lesson") stopVideo(); if ($("clip").open) $("clip").close();
   VIEWS.forEach(x => $("v-"+x).hidden = x !== v); shown = v; document.body.classList.toggle("focus", v === "quiz"); document.body.dataset.v = v;
   document.querySelectorAll("#tabs a:not(.logo):not(.streak)").forEach((a,i) => i === TAB[v] ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
   scrollTo(0,0); showStreak();
-  ({home, learn, practise, notes, progress, subject:() => subject(arg), quiz:() => quiz(arg), lesson:() => { lesson(arg, jump); jump = null; }})[v]();
+  ({home, learn, practise, exam, notes, progress, subject:() => subject(arg), quiz:() => quiz(arg), lesson:() => { lesson(arg, jump); jump = null; }})[v]();
   if (h === "search") $("find").focus();
 }
-addEventListener("hashchange", route);
-route();
+$("lost").hidden = !self.MISSING;
+if (L.length && DECKS.length) { addEventListener("hashchange", route); route(); tick(); }
+else { $("lost").hidden = true; document.querySelector("main").innerHTML = `<div class="wrap"><h1>ARCHIDEIA didn't load fully</h1><p style="margin:14px 0 20px">Check your internet connection, then try again. Your notes and scores are safe.</p><button class="main" onclick="location.reload()">Try again</button></div>`; }
 }
 </script>
 </body>
