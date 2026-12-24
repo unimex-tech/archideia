@@ -7,9 +7,18 @@
 //   M question            pick every right one: + right, - wrong :: why
 //   O question            put in order:        > first, > second ...
 //   P question            match the pairs:     & left => right
+// Flashcards are in tools/questions/cards.txt: "# topic id", then "front :: back" on each line. Add new ones to the END of a topic too.
 //   ! why the right answer is right            % a sum that must give the answer (JavaScript, ** for powers)
 const fs = require("fs"), path = require("path"), root = path.join(__dirname, "..");
 const TYPE = {N:"num", M:"many", O:"order", P:"match"}, seen = new Set(), problems = [], out = []; let total = 0;
+const cards = {}; let topic, all = new Set();
+fs.readFileSync(path.join(__dirname, "questions", "cards.txt"), "utf8").split(/\r?\n/).forEach((line, n) => {
+  if (!line.trim()) return;
+  const bad = m => problems.push(`Cards line ${n+1}: ${m}: ${line}`);
+  if (line.startsWith("# ")) { topic = line.slice(2).trim(); if (cards[topic]) bad("topic used twice"); cards[topic] = []; return; }
+  const p = line.split(" :: ").map(x => x.trim()); if (p.length !== 2 || !p[0] || !p[1]) return bad("needs one front and one back");
+  if (all.has(p[0])) bad("card used twice"); all.add(p[0]); if (p[0].length > 90 || p[1].length > 130) bad("too long for a card"); cards[topic].push(p);
+});
 const nums = s => (s.replace(/−/g, "-").replace(/[⅓½¼]/g, c => ({"⅓":1/3,"½":.5,"¼":.25})[c]).match(/-?\d+(\.\d+)?/g) || []).map(Number);
 for (const S of ["Maths","Physics","Chemistry","Biology"]) {
   const sets = []; let set, q;
@@ -37,8 +46,11 @@ for (const S of ["Maths","Physics","Chemistry","Biology"]) {
     delete q.n; delete q.sum;
   }));
   total += sets.reduce((a, s) => a + s.quiz.length, 0);
-  out.push(...sets.map(s => `{"id":${JSON.stringify(s.id)},"subject":"${S}","title":${JSON.stringify(s.title)},"quiz":[\n${s.quiz.map(q => JSON.stringify(q)).join(",\n")}]}`));
+  out.push(...sets.map(s => `{"id":${JSON.stringify(s.id)},"subject":"${S}","title":${JSON.stringify(s.title)},"cards":${(cards[s.id] || []).length},"quiz":[\n${s.quiz.map(q => JSON.stringify(q)).join(",\n")}]}`));
 }
+// Topics with their own lesson file say how many cards they have, so the app can show it before it loads the cards.
+for (const id in cards) if (!seen.has(id)) { const f = path.join(root, "lessons", id + ".js"), m = fs.existsSync(f) && fs.readFileSync(f, "utf8").match(/\bcards: (\d+)/); if (!m || +m[1] !== cards[id].length) problems.push(`Cards: "${id}" isn't a topic, or lessons/${id}.js needs "cards: ${cards[id].length}"`); }
+if (!problems.length) fs.writeFileSync(path.join(root, "lessons", "cards.js"), `// Made by tools/build-questions.js from tools/questions/cards.txt. Change that file, not this one.\nwindow.CARDS = {\n${Object.entries(cards).map(([id, c]) => `${JSON.stringify(id)}:${JSON.stringify(c)}`).join(",\n")}\n};\n`);
 // One file, because one download is quicker than four on slow internet.
 if (!problems.length) fs.writeFileSync(path.join(root, "lessons", "questions.js"), `// Made by tools/build-questions.js from tools/questions/. Change those files, not this one.\n(window.SETS = window.SETS || []).push(\n${out.join(",\n")});\n`);
-console.log(problems.length ? "PROBLEMS\n" + problems.join("\n") : `${total} questions, all checks passed.`); process.exitCode = problems.length ? 1 : 0;
+console.log(problems.length ? "PROBLEMS\n" + problems.join("\n") : `${total} questions and ${all.size} flashcards, all checks passed.`); process.exitCode = problems.length ? 1 : 0;

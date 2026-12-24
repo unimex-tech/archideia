@@ -1,0 +1,249 @@
+# quadratics
+What does a quadratic equation look like? :: ax² + bx + c = 0, where a isn't 0.
+What is the quadratic formula? :: x = (−b ± √(b² − 4ac)) ÷ 2a
+What is the discriminant? :: b² − 4ac. It tells you how many answers there are.
+b² − 4ac is more than 0. How many answers? :: Two different answers.
+b² − 4ac is exactly 0. How many answers? :: One answer. The curve just touches the x-axis.
+b² − 4ac is less than 0. How many answers? :: No real answers. The curve never meets the x-axis.
+What shape is the graph of a quadratic? :: A parabola. It's U-shaped if a is positive, and upside down if a is negative.
+You have (x + 3)(x − 2) = 0. What do you do next? :: Make each bracket equal 0. So x = −3 or x = 2.
+
+# maths-linear
+What is the main rule for solving an equation? :: Do the same thing to both sides.
+How do you undo + 5? :: Subtract 5 from both sides.
+How do you undo × 3? :: Divide both sides by 3.
+There's an x on both sides. What do you do first? :: Take the smaller number of x's away from both sides.
+How do you multiply out 3(x + 4)? :: Multiply everything in the bracket: 3x + 12.
+How can you check your answer? :: Put it back into the equation. Both sides should match.
+When do you turn an inequality sign around? :: When you multiply or divide both sides by a negative number.
+What are simultaneous equations? :: Two or more equations that must be true at the same time.
+
+# maths-lines
+What is the equation of a straight line? :: y = mx + c
+In y = mx + c, what is m? :: The gradient, which is how steep the line is.
+In y = mx + c, what is c? :: Where the line crosses the y-axis.
+How do you find a gradient from two points? :: Change in y ÷ change in x.
+What do parallel lines have in common? :: The same gradient.
+Two lines are at right angles. What do their gradients multiply to? :: −1
+What does the line y = 3 look like? :: Flat. It goes straight across at a height of 3.
+What does the line x = 3 look like? :: Straight up and down, through 3 on the x-axis.
+
+# maths-numbers
+How do you add two fractions? :: Give them the same bottom number, then add the tops.
+How do you multiply two fractions? :: Multiply the tops, then multiply the bottoms.
+How do you divide by a fraction? :: Flip the second fraction, then multiply.
+What does per cent mean? :: Out of 100.
+How do you find 10% of a number? :: Divide it by 10.
+What do you multiply by to add 20%? :: 1.2
+What do you multiply by to take off 20%? :: 0.8
+How do you share an amount in the ratio 2 : 3? :: Divide it by 5 to get one part. Then take 2 parts and 3 parts.
+
+# maths-powers
+How do you multiply powers of the same number? :: Add the powers: 2³ × 2⁴ = 2⁷.
+How do you divide powers of the same number? :: Subtract the powers: 2⁵ ÷ 2³ = 2².
+How do you work out a power of a power? :: Multiply the powers: (x³)² = x⁶.
+What is any number (except 0) to the power 0? :: 1
+What does a negative power mean? :: 1 divided by the positive power: 5⁻² = 1/25.
+What does the power ½ mean? :: The square root: 9 to the power ½ is 3.
+What is standard form? :: A number that is at least 1 but less than 10, times a power of 10. For example, 4.5 × 10⁴.
+What are the first ten square numbers? :: 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100.
+
+# maths-triangles
+What is Pythagoras' theorem? :: a² + b² = c², where c is the longest side of a right-angled triangle.
+What is the hypotenuse? :: The longest side. It's opposite the right angle.
+What is sin of an angle? :: Opposite ÷ hypotenuse
+What is cos of an angle? :: Adjacent ÷ hypotenuse
+What is tan of an angle? :: Opposite ÷ adjacent
+What do the angles in a triangle add up to? :: 180°
+What is sin 30°? :: ½
+When do you use inverse sin, cos or tan? :: When you know two sides and want an angle.
+
+# maths-data
+How do you find the mean? :: Add all the numbers, then divide by how many there are.
+How do you find the median? :: Put the numbers in order and take the middle one.
+There are two middle numbers. What is the median? :: Halfway between them.
+What is the mode? :: The most common value.
+What is the range? :: The biggest value minus the smallest.
+How do you work out a probability? :: Ways it can happen ÷ all possible outcomes, if every outcome is equally likely.
+What do all the probabilities add up to? :: 1
+Two events don't affect each other. How do you find the chance of both? :: Multiply their probabilities.
+
+# physics-motion
+What is the formula for speed? :: Speed = distance ÷ time
+What is velocity? :: Speed in a certain direction.
+What is the formula for acceleration? :: Acceleration = change in velocity ÷ time
+What is the unit of acceleration? :: m/s² (metres per second squared)
+What does the gradient of a distance-time graph show? :: Speed
+What does the gradient of a speed-time graph show? :: Acceleration
+What does the area under a speed-time graph show? :: Distance travelled
+What is the difference between a scalar and a vector? :: A scalar only has a size. A vector has a size and a direction.
+
+# physics-forces
+What is Newton's first law? :: An object stays still, or keeps a steady velocity, unless a resultant force acts on it.
+What is Newton's second law? :: Force = mass × acceleration
+What is Newton's third law? :: When two objects push on each other, the forces are equal and opposite.
+What is the formula for weight? :: Weight = mass × gravitational field strength
+What is the difference between mass and weight? :: Mass is how much matter there is, in kg. Weight is the pull of gravity on it, in N.
+What is terminal velocity? :: The steady speed of a falling object when air resistance balances its weight.
+What is Hooke's law? :: Force = spring constant × extension
+What is the formula for a moment? :: Moment = force × distance from the pivot
+
+# physics-energy
+What is the law of conservation of energy? :: Energy can't be made or destroyed. It only moves from one store to another.
+What is the formula for kinetic energy? :: ½ × mass × speed²
+What is the formula for gravitational potential energy? :: Mass × gravitational field strength × height
+What is the formula for work done? :: Work = force × distance moved in the direction of the force
+What is power? :: The energy transferred each second. Power = energy ÷ time.
+What is the formula for efficiency? :: Useful energy out ÷ total energy in
+What is the unit of energy? :: The joule (J)
+What is the unit of power? :: The watt (W). One watt is one joule each second.
+
+# physics-waves
+What is the wave equation? :: Wave speed = frequency × wavelength
+What is wavelength? :: The distance from one peak to the next.
+What is frequency? :: The number of waves each second, in hertz (Hz).
+What is amplitude? :: The height of a wave from the middle to a peak.
+How do the vibrations move in a transverse wave? :: At right angles to the direction the wave travels.
+How do the vibrations move in a longitudinal wave? :: Back and forth, along the direction the wave travels.
+What is the law of reflection? :: The angle of incidence equals the angle of reflection.
+What is the order of the electromagnetic spectrum, longest waves first? :: Radio, microwave, infrared, visible light, ultraviolet, X-rays, gamma rays.
+
+# physics-electricity
+What is Ohm's law? :: Voltage = current × resistance
+What is electric current? :: The flow of charge. It's measured in amperes (A).
+What is the formula for electrical power? :: Power = voltage × current
+What is the formula for charge? :: Charge = current × time
+What happens to current in a series circuit? :: It's the same all the way round.
+What happens to voltage in a parallel circuit? :: Every branch gets the same voltage.
+How do you find the total resistance in series? :: Add the resistances.
+What does a fuse do? :: It melts and breaks the circuit if the current is too big.
+
+# physics-pressure
+What is the formula for momentum? :: Momentum = mass × velocity
+What is the unit of momentum? :: kg m/s
+What is conservation of momentum? :: The total momentum stays the same if no outside force acts.
+What is the formula for pressure? :: Pressure = force ÷ area
+What is the unit of pressure? :: The pascal (Pa). One pascal is one newton on each square metre.
+What is the formula for pressure in a liquid? :: Depth × density × gravitational field strength
+Why do crumple zones make cars safer? :: The crash takes longer, so the force on you is smaller.
+What causes gas pressure? :: Particles hitting the walls of the container.
+
+# chemistry-atoms
+What is an atomic number? :: The number of protons in an atom.
+What is a mass number? :: The number of protons and neutrons added together.
+What are isotopes? :: Atoms of the same element with different numbers of neutrons.
+Why does an atom have no overall charge? :: It has the same number of protons and electrons.
+How many electrons fit in the first two shells? :: 2 in the first and 8 in the second.
+What does the group number tell you in Groups 1 to 7? :: The number of electrons in the outer shell.
+What does the period number tell you? :: The number of electron shells.
+What are the elements in Group 7 called? :: The halogens
+
+# chemistry-bonding
+What is an ionic bond? :: The strong attraction between positive and negative ions.
+What is a covalent bond? :: A pair of electrons shared between two atoms.
+What is metallic bonding? :: Positive metal ions held together by electrons that are free to move.
+What is an ion? :: An atom or group of atoms with a charge, because it has lost or gained electrons.
+Which ions do metals form? :: Positive ions, because they lose electrons.
+Why do metals conduct electricity? :: They have electrons that are free to move.
+Why do ionic compounds have high melting points? :: Strong forces hold the ions together, so it takes a lot of energy to separate them.
+What is an alloy? :: A mixture of a metal with at least one other element, such as steel.
+
+# chemistry-amounts
+How do you find moles from mass? :: Moles = mass ÷ relative formula mass
+How many particles are in one mole? :: 6.02 × 10²³. This is called the Avogadro constant.
+What does it mean to balance an equation? :: Make the number of each kind of atom the same on both sides.
+What is relative formula mass? :: The relative atomic masses of all the atoms in a formula, added together.
+What is conservation of mass? :: The total mass doesn't change in a chemical reaction.
+What is a limiting reactant? :: The reactant that runs out first, so the reaction stops.
+What is the formula for percentage yield? :: Actual mass made ÷ the most you could make × 100
+How do you find concentration in g/dm³? :: Mass of the dissolved substance in g ÷ volume of solution in dm³
+
+# chemistry-acids
+What does an acid release in water? :: Hydrogen ions, H⁺
+What does an alkali release in water? :: Hydroxide ions, OH⁻
+What does pH tell you? :: How acidic or alkaline a solution is. Below 7 is acidic, 7 is neutral and above 7 is alkaline.
+Acid + alkali → ? :: Salt + water
+Acid + metal → ? :: Salt + hydrogen
+Acid + carbonate → ? :: Salt + water + carbon dioxide
+Which acid makes nitrates? :: Nitric acid, HNO₃
+What is the ionic equation for neutralisation? :: H⁺ + OH⁻ → H₂O
+
+# chemistry-rates
+What must happen for particles to react? :: They must collide with enough energy.
+What can speed up a reaction? :: A higher temperature, a higher concentration or gas pressure, more surface area or a catalyst.
+What is a catalyst? :: Something that speeds up a reaction without being used up.
+What is activation energy? :: The least energy that particles need to react when they collide.
+What is an exothermic reaction? :: One that gives out energy, so the surroundings get warmer.
+What is an endothermic reaction? :: One that takes in energy, so the surroundings get cooler.
+Is energy taken in or given out when bonds break? :: Taken in. Energy is given out when new bonds form.
+How do you find the average rate of a reaction? :: Amount of product made ÷ time taken
+
+# chemistry-matter
+How are the particles arranged in a solid? :: Close together in fixed places, where they vibrate.
+How are the particles arranged in a liquid? :: Close together, but able to move past each other.
+How are the particles arranged in a gas? :: Far apart, moving quickly in all directions.
+What is a mixture? :: Two or more substances that aren't chemically joined.
+What is a compound? :: Two or more elements chemically joined together.
+What does filtration separate? :: A solid that doesn't dissolve from a liquid.
+What does fractional distillation separate? :: Liquids with different boiling points.
+How can you test whether a substance is pure? :: Check its melting point. A pure substance melts at one exact temperature.
+
+# biology-cells
+What does the nucleus do? :: It holds the DNA and controls what the cell does.
+What do mitochondria do? :: They release energy from food by aerobic respiration.
+What do ribosomes do? :: They build proteins.
+What is diffusion? :: Particles spreading from where there are more of them to where there are fewer.
+What is osmosis? :: Water moving through a partly permeable membrane, from a dilute to a more concentrated solution.
+What is active transport? :: Moving substances from a lower to a higher concentration, using energy.
+What is a stem cell? :: A cell that can become different types of cell.
+What is the formula for magnification? :: Image size ÷ real size
+
+# biology-energy
+What is the word equation for photosynthesis? :: Carbon dioxide + water → glucose + oxygen. It needs light.
+What is the word equation for aerobic respiration? :: Glucose + oxygen → carbon dioxide + water. It releases energy.
+What does chlorophyll do? :: It takes in light energy for photosynthesis.
+What are stomata? :: Tiny holes in leaves that let gases in and out.
+What does xylem carry? :: Water and minerals, up from the roots.
+What does phloem carry? :: Sugars, to every part of the plant.
+What is transpiration? :: Water evaporating from the leaves of a plant.
+What does yeast make when it respires without oxygen? :: Ethanol and carbon dioxide. This is called fermentation.
+
+# biology-genetics
+What is DNA? :: The molecule that carries genetic information. It's shaped like a twisted ladder.
+What is a gene? :: A short section of DNA that holds the instructions for a protein.
+What is an allele? :: One version of a gene.
+What does dominant mean? :: The allele shows even if you have only one copy.
+What does recessive mean? :: The allele only shows if you have two copies.
+What are the four bases in DNA, and how do they pair? :: A pairs with T, and C pairs with G.
+What does meiosis make? :: Four different cells, each with half the chromosomes. They become egg or sperm cells.
+What is a mutation? :: A change in the DNA.
+
+# biology-body
+What do red blood cells do? :: They carry oxygen, using haemoglobin.
+What do platelets do? :: They help the blood to clot.
+What do arteries do? :: They carry blood away from the heart, at high pressure.
+What do veins do? :: They carry blood back to the heart. Their valves stop it flowing backwards.
+What are capillaries? :: Tiny blood vessels with very thin walls, where substances pass in and out.
+What is an enzyme? :: A protein that speeds up a reaction in living things.
+What does the small intestine do? :: It finishes digestion and absorbs digested food into the blood.
+What is homeostasis? :: Keeping conditions inside the body steady, such as temperature and blood sugar.
+
+# biology-ecology
+What is a producer? :: A living thing that makes its own food, such as a green plant.
+What is a consumer? :: A living thing that gets energy by eating others.
+What do decomposers do? :: They break down dead things and waste, and return minerals to the soil.
+What is an ecosystem? :: All the living things in a place, and the non-living things around them.
+What is biodiversity? :: The variety of different living things in an area.
+What is an adaptation? :: A feature that helps a living thing survive where it lives.
+What is natural selection? :: Those best suited to where they live survive, breed and pass on their genes.
+What is selective breeding? :: People choosing which plants or animals breed, to get useful features.
+
+# biology-health
+What is a pathogen? :: A microbe that causes disease, such as some bacteria and viruses.
+What are the four main kinds of pathogen? :: Bacteria, viruses, fungi and protists.
+What does an antibody do? :: It sticks to one kind of germ and helps the body destroy it.
+How does a vaccine work? :: It trains your immune system with a harmless form or part of a germ.
+What do antibiotics do? :: They kill bacteria or stop them growing. They don't work on viruses.
+What is immunity? :: Being protected from a disease, because your body can fight it quickly.
+What is a non-communicable disease? :: One you can't catch from someone else, such as heart disease.
+What is protein needed for in food? :: Growing and repairing the body.

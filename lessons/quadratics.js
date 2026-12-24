@@ -5,6 +5,7 @@
   id: "quadratics",
   subject: "Maths",
   title: "Quadratic equations",
+  cards: 8, // how many flashcards it has in tools/questions/cards.txt
   about: "Solve any quadratic equation with three methods, and know which one to choose.",
   minutes: 12,
   youtube: "I9G9cWyAVfY",
