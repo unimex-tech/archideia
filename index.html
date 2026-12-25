@@ -76,7 +76,7 @@ body:not(.focus){padding-bottom:calc(68px + var(--sb))}.focus #tabs,.focus #top{
 #day{margin-top:44px;display:grid;gap:4px 60px;grid-template-columns:minmax(0,1fr)}#day h2{color:var(--gold);font-size:19px;margin:0}.big{font:500 clamp(28px,3.6vw,40px)/1.2 "STIX Two Text",Georgia,serif;margin:8px 0 10px;text-wrap:balance}
 .ask button{display:flex;width:100%;justify-content:flex-start;text-align:left;background:none;border-radius:0;border-top:1px solid var(--line);font:400 19px/1.3 "STIX Two Text",Georgia,serif;min-height:56px;padding:12px 4px}.ask button:hover{background:var(--deep)}
 @media(min-width:760px){#day{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
-#again,.nudge{margin-top:40px;background:var(--deep);border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}#again:not([hidden])+.nudge{margin-top:12px}#again p,.nudge p{margin:0}
+#again,.nudge{margin-top:40px;background:var(--deep);border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}#again:not([hidden])+.nudge{margin-top:12px}#again p,.nudge p{margin:0}.nudge>p{flex:1 1 260px}.warm .nudge p{margin:0}
 
 /* ---------- search and lesson lists */
 .find{position:relative;margin:22px 0 28px;max-width:640px}.find svg{position:absolute;left:18px;top:15px;color:var(--soft)}.find input{padding-left:54px;height:54px;border-radius:99px;border-color:#0000}
@@ -196,6 +196,7 @@ button.set{background:none;border-radius:12px;text-align:left;justify-content:st
   <div class="hits" id="hits" hidden></div>
   <div class="tiles" data-tiles></div>
   <div class="shelf"><h2>Newest lesson</h2><ul id="newest" class="path"></ul></div>
+  <div id="askLearn"></div>
 </div></section>
 
 <section id="v-subject" hidden>
@@ -269,6 +270,10 @@ button.set{background:none;border-radius:12px;text-align:left;justify-content:st
 {
 // The address used in "Challenge a friend" links. Empty means: the address the app is open at.
 const APP_URL = "";
+// The Google form where students ask for a topic. The two numbers are its subject and topic questions, so the app can fill them in.
+const ASK = "https://docs.google.com/forms/d/e/1FAIpQLSdR_WEwZGMfNZZlZ-oeZephivQcI7VWsUBbQtBwuaHCICtncg/viewform", ASK_SUBJECT = "entry.401810975", ASK_TOPIC = "entry.1212235899";
+const askLink = (k, v) => ASK + (v ? `?usp=pp_url&${k}=${encodeURIComponent(v)}` : "");
+const askCard = s => `<div class="nudge"><p><b>Can't find your topic?</b><br><span class="soft">Tell us what you'd like a video on. It opens a short form, and you don't need to sign in.</span></p><a class="btn" href="${askLink(ASK_SUBJECT, s)}" target="_blank" rel="noopener">Ask for a topic</a></div>`;
 // Topics in the order students see them. A topic opens when it has a full video in videos.js or its own lesson file.
 // The others say "Coming soon". A new lesson file must use the topic's name as its title.
 const TOPICS = {
@@ -359,7 +364,7 @@ $("find").oninput = e => {
   DECKS.forEach(d => { if (d.cards && d.title.toLowerCase().includes(v)) r.push([d.title, `${d.subject}, ${d.cards} flashcards`, "cards-" + d.id]); });
   if ("flashcards".includes(v) && v.length > 2) r.unshift(["Flashcards", "Practise", "cards"]);
   VIDS.forEach(x => { if (x.short && x.title.toLowerCase().includes(v)) r.push([x.title, "Quick video", null, null, x.id]); });
-  $("hits").innerHTML = r.length ? r.slice(0,8).map(x => `<a ${x[4] ? `href="https://www.youtube.com/shorts/${x[4]}" target="_blank" rel="noopener" data-clip="${x[4]}"` : `href="#${x[2]}"`}${x[3] != null ? ` data-s="${x[3]}"` : ""}><b>${esc(x[0])}</b><span class="soft">${esc(x[1])}</span></a>`).join("") : `<p class="soft">No topic matches that yet.</p>`;
+  $("hits").innerHTML = r.length ? r.slice(0,8).map(x => `<a ${x[4] ? `href="https://www.youtube.com/shorts/${x[4]}" target="_blank" rel="noopener" data-clip="${x[4]}"` : `href="#${x[2]}"`}${x[3] != null ? ` data-s="${x[3]}"` : ""}><b>${esc(x[0])}</b><span class="soft">${esc(x[1])}</span></a>`).join("") : `<p class="soft">No topic matches that yet.</p><a href="${esc(askLink(ASK_TOPIC, e.target.value.trim().slice(0,100)))}" target="_blank" rel="noopener"><b>Ask us to make a video on it</b></a>`;
 };
 $("hits").onclick = e => { const a = e.target.closest("a"); if (a && a.dataset.s) jump = +a.dataset.s; };
 // A small drawing for each topic. A topic without one uses its subject's drawing.
@@ -381,12 +386,12 @@ const PLAY = `<svg class="p" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 
 const step = (t, l, s) => { const w = l && seen(l), d = `<svg class="d" viewBox="0 0 200 130" aria-hidden="true">${PICS[t] || `<use href="#${s}"/>`}</svg>`;
   return l ? `<li><a class="ep" href="#${l.id}"><span class="still ${s}">${d}${l.cover ? `<img src="${l.cover}" alt="">` : thumb(l.youtube)}<span class="go">${PLAY}</span>${w.t > 5 || w.done ? `<span class="seen"><i style="width:${w.done ? 100 : w.t/w.d*100}%"></i></span>` : ""}</span><span><h3>${esc(t)}</h3><span class="soft">${w.done ? "Watched, " : ""}${length(l)}${l.quiz.length ? `, ${l.quiz.length} questions` : ""}${S.best[l.id] != null ? `, best score ${S.best[l.id]}` : ""}</span></span></a></li>`
   : `<li class="ep off"><span class="still ${s}">${d}</span><span><h3>${esc(t)}</h3><span class="soft">Coming soon</span></span></li>`; };
-function learn() { $("find").value = ""; $("hits").hidden = true; const l = newest(); $("newest").innerHTML = step(l.title, l, l.subject); }
+function learn() { $("askLearn").innerHTML = askCard(); $("find").value = ""; $("hits").hidden = true; const l = newest(); $("newest").innerHTML = step(l.title, l, l.subject); }
 function subject(s) {
   $("subHead").className = "hero " + s; $("subHead").innerHTML = `${ART[s]}<div class="wrap in"><h1>${s}</h1><p>${ABOUT[s]}</p></div>`;
   $("path").innerHTML = TOPICS[s].map(t => step(t, lessonOf(t), s)).join("");
   clips("subClips", VIDS.filter(v => v.short && v.subject === s));
-  $("subWarm").innerHTML = `<h2>Practice questions</h2>${topics(s)}<h2 style="margin-top:34px">Flashcards</h2>${cardTopics(s)}`; curSub = s.toLowerCase();
+  $("subWarm").innerHTML = `<h2>Practice questions</h2>${topics(s)}<h2 style="margin-top:34px">Flashcards</h2>${cardTopics(s)}${askCard(s)}`; curSub = s.toLowerCase();
 }
 
 // ---------- lesson
