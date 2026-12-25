@@ -2,7 +2,7 @@
 // The app opens from the saved copy straight away, then quietly saves the newest version for the next visit.
 // Add every new lesson file and picture to FILES. Videos always need internet.
 const CACHE = "archideia-1";
-const FILES = ["./", "videos.js", "lessons/quadratics.js", "lessons/quadratics.jpg", "lessons/warmups.js", "lessons/questions.js", "lessons/cards.js", "emblem.jpg", "manifest.webmanifest", "icons/icon-192.png"];
+const FILES = ["./", "videos.js", "lessons/quadratics.js", "lessons/quadratics.jpg", "lessons/motion.js", "lessons/warmups.js", "lessons/questions.js", "lessons/cards.js", "emblem.jpg", "manifest.webmanifest", "icons/icon-192.png"];
 const FONTS = "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=STIX+Two+Text:ital,wght@0,400;0,500;1,400;1,500&display=swap";
 const full = p => new URL(p, registration.scope).href;
 

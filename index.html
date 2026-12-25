@@ -100,6 +100,8 @@ a.ep:hover h3{color:var(--gold)}.off .still{opacity:.55}.off h3{color:var(--soft
 .sec.chap{padding-block:10px}.sec.chap header{margin:0;flex-wrap:nowrap}.sec.chap h2{font-size:18px;font-weight:500}.sec.chap button{flex:none}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.35}.fr span:first-child{border-bottom:2px solid;padding:0 6px}
 aside{position:sticky;top:24px}@media(max-width:1120px){aside{position:static;border-top:1px solid var(--line);padding-top:26px}}aside textarea{min-height:220px;resize:vertical;margin:14px 0 10px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin:18px 0;max-width:640px}.figs.one{max-width:380px}.figs figure{margin:0}.figs svg{display:block;width:100%;height:auto;border-radius:14px;background:radial-gradient(circle at 50% 45%,#4a2a93,#1b1145 78%)}.figs text{fill:#e6ebf8;font:500 14px Outfit,sans-serif}.figs figcaption{margin-top:9px;font-size:16px;line-height:1.45;color:var(--soft)}.figs figcaption b{color:var(--ink)}
+.sec details{background:var(--deep);border-radius:14px;margin:10px 0;max-width:640px}.sec summary{cursor:pointer;padding:14px 18px;font-weight:500;line-height:1.4}.sec details p{margin:0;padding:0 18px 16px}.sec details b{color:var(--green)}.sec i.m{font-size:1.12em}.sec .eq i.m{font-size:1em}
 .lab{background:var(--deep);border-radius:18px;padding:18px;margin:16px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}@media(max-width:560px){.lab{grid-template-columns:minmax(0,1fr)}}
 .lab svg{width:100%;height:auto;background:radial-gradient(circle at 50% 45%,#123c9c,#071646 75%);border-radius:12px;display:block}.lab label{display:block;font-weight:500}.lab input{padding:0;border:0;height:36px;accent-color:var(--gold);background:none}#labOut{font-weight:600;margin:6px 0 0}
 
@@ -264,6 +266,7 @@ button.set{background:none;border-radius:12px;text-align:left;justify-content:st
 
 <script src="videos.js" onerror="window.MISSING=1"></script>
 <script src="lessons/quadratics.js" onerror="window.MISSING=1"></script>
+<script src="lessons/motion.js" onerror="window.MISSING=1"></script>
 <script src="lessons/warmups.js" onerror="window.MISSING=1"></script>
 <script src="lessons/questions.js" onerror="window.MISSING=1"></script>
 <script>
@@ -285,10 +288,10 @@ const TOPICS = {
 const ABOUT = {Maths:"Equations, shapes and patterns, one clear step at a time.", Physics:"How things move, push, pull and carry energy.", Chemistry:"What things are made of, and how they change.", Biology:"How living things work, from cells to bodies."};
 const HUE = {Maths:"#73c7ff",Physics:"#f8c452",Chemistry:"#73e699",Biology:"#ff8a7d"}, SUBS = Object.keys(TOPICS);
 const inClaude = !!self.claude || /claude/.test(location.hostname);
-const $ = id => document.getElementById(id), READY = self.LESSONS || [], VIDS = self.VIDEOS || [], DECKS = [...READY, ...(self.SETS || [])], KEY = "archideia.v1";
+const $ = id => document.getElementById(id), READY = self.LESSONS || [], VIDS = self.VIDEOS || [], DECKS = [...READY.filter(l => l.quiz.length), ...(self.SETS || [])], KEY = "archideia.v1";
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const math = s => esc(s).replace(/\b([abm]?x|[yk])\b|([0-9(⅓])([xyk])/g, (m,a,b,c) => a ? `<i>${a}</i>` : `${b}<i>${c}</i>`);
-// The practice questions and flashcards that go with a topic, for lessons that don't have a file of their own yet.
+// The practice questions and flashcards that go with a topic, for lessons without questions of their own.
 const SET_OF = {"Trigonometry":"maths-triangles","Motion":"physics-motion","Forces":"physics-forces","Energy":"physics-energy","Momentum":"physics-pressure","Waves":"physics-waves","Electricity":"physics-electricity","Pressure":"physics-pressure","Balancing chemical equations":"chemistry-amounts","The mole":"chemistry-amounts","The cell":"biology-cells","Genetics":"biology-genetics"};
 // A topic with a video but no lesson file still opens, using the video's own chapters.
 // Its id is the topic name in small letters with dashes. A later lesson file should use the same id, so students keep their notes.
