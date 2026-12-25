@@ -213,7 +213,7 @@ button.set{background:none;border-radius:12px;text-align:left;justify-content:st
     <div class="player" id="player"></div>
     <h1 id="lTitle"></h1>
     <div class="row" style="margin:0 0 30px"><a class="btn main" id="toQuiz">Practise this lesson</a><a class="btn" id="toCards">Flashcards</a><a class="btn" id="yt" target="_blank" rel="noopener">Watch on YouTube</a></div>
-    <p class="soft" id="soon" hidden>The notes and practice questions for this lesson are being prepared.</p>
+    <p class="soft" id="soon" hidden>The written notes for this lesson are being prepared. Tap a part below to play it in the video.</p>
     <div id="notesBody"></div><div id="lesClips" class="shelf" hidden><h2>Quick videos on this topic</h2><div class="clips"></div></div></div>
     <aside><h3 id="mineH">My notes on this lesson</h3><textarea id="mine" aria-labelledby="mineH" placeholder="Write what you want to remember"></textarea><p class="soft" style="font-size:15px;margin:0" id="saved">Saved on this device only.</p></aside>
   </div>
@@ -283,6 +283,8 @@ const inClaude = !!self.claude || /claude/.test(location.hostname);
 const $ = id => document.getElementById(id), READY = self.LESSONS || [], VIDS = self.VIDEOS || [], DECKS = [...READY, ...(self.SETS || [])], KEY = "archideia.v1";
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const math = s => esc(s).replace(/\b([abm]?x|[yk])\b|([0-9(⅓])([xyk])/g, (m,a,b,c) => a ? `<i>${a}</i>` : `${b}<i>${c}</i>`);
+// The practice questions and flashcards that go with a topic, for lessons that don't have a file of their own yet.
+const SET_OF = {"Trigonometry":"maths-triangles","Motion":"physics-motion","Forces":"physics-forces","Energy":"physics-energy","Momentum":"physics-pressure","Waves":"physics-waves","Electricity":"physics-electricity","Pressure":"physics-pressure","Balancing chemical equations":"chemistry-amounts","The mole":"chemistry-amounts","The cell":"biology-cells","Genetics":"biology-genetics"};
 // A topic with a video but no lesson file still opens, using the video's own chapters.
 // Its id is the topic name in small letters with dashes. A later lesson file should use the same id, so students keep their notes.
 const L = SUBS.flatMap(s => TOPICS[s].map(t => {
@@ -463,7 +465,7 @@ function lesson(l, sec) {
   S.last = l.id; active(); save();
   if (cur !== l) {
     stopVideo(true); cur = l; $("player").className = "player " + l.subject; $("lTitle").textContent = l.title; $("lBack").textContent = l.subject; $("lBack").href = "#" + l.subject.toLowerCase();
-    $("toQuiz").href = `#${l.id}-practice`; $("toQuiz").hidden = !l.quiz.length; $("toCards").href = "#cards-" + l.id; $("toCards").hidden = !l.cards; $("soon").hidden = !l.auto;
+    const set = l.quiz.length ? l : DECKS.find(d => d.id === SET_OF[l.title]) || {}; $("toQuiz").href = `#${set.id}-practice`; $("toQuiz").textContent = set === l ? "Practise this lesson" : "Practise this topic"; $("toQuiz").hidden = !set.id; $("toCards").href = "#cards-" + set.id; $("toCards").hidden = !set.cards; $("soon").hidden = !l.auto;
     clips("lesClips", VIDS.filter(v => v.short && v.topic === l.title)); $("yt").href = `https://youtu.be/${l.youtube}`;
     $("notesBody").innerHTML = l.notes.map((n,i) => `<section class="sec${n.b ? "" : " chap"}" id="s${i}"><header><h2>${esc(n.h)}</h2><button class="play" data-t="${n.t}">Play from ${clock(n.t)}</button></header>${n.b}${n.graph ? "<p>Move the sliders and watch the curve change.</p>" + LAB : ""}</section>`).join("");
     $("notesBody").onclick = e => { const b = e.target.closest(".play"); if (b) { player(l, +b.dataset.t); $("player").scrollIntoView({block:"center"}); } };

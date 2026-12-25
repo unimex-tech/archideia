@@ -18,6 +18,9 @@ const SUBJECT = {Maths:/#maths?\b|#mathematics/, Physics:/#physics/, Chemistry:/
 const plain = s => s.replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&amp;/g,"&");
 const pick = (s, re) => { const m = s.match(re); return m ? plain(m[1]) : ""; };
 
+// Takes out hashtags and an ending like "| Physics", and puts back the space YouTube drops when a title was typed on two lines.
+const tidy = s => s.replace(/#[\p{L}\p{N}_]+/gu,"").replace(/\s*\|\s*(maths?|physics|chemistry|biology)\s*$/i,"").replace(/([?!.])(?=[A-Z][a-z])/g,"$1 ").replace(/([a-z]{5,})(?=[A-Z][a-z]+ )/g,"$1. ").replace(/\s+/g," ").trim();
+
 function read(xml) {
   return xml.split("<entry>").slice(1).map(e => {
     const raw = pick(e, /<title>([^<]*)<\/title>/), desc = pick(e, /<media:description>([^<]*)<\/media:description>/);
@@ -26,7 +29,7 @@ function read(xml) {
     let subject = Object.keys(SUBJECT).find(s => SUBJECT[s].test(text)) || null, topic = null;
     for (const s of subject ? [subject] : Object.keys(WORDS)) { const t = Object.keys(WORDS[s]).find(t => WORDS[s][t].test(text)); if (t) { subject = s; topic = t; break; } }
     const chapters = [...desc.matchAll(/^\s*(?:(\d+):)?(\d{1,2}):(\d{2})\s+(.+?)\s*$/gm)].map(m => [(+m[1]||0)*3600 + +m[2]*60 + +m[3], m[4]]);
-    const v = {id: pick(e, /<yt:videoId>([\w-]+)</), title: raw.replace(/#[\p{L}\p{N}_]+/gu,"").replace(/\s+/g," ").trim() || raw, date: pick(e, /<published>([^<]*)</), short: /\/shorts\//.test(e), subject, topic};
+    const v = {id: pick(e, /<yt:videoId>([\w-]+)</), title: tidy(raw) || raw, date: pick(e, /<published>([^<]*)</), short: /\/shorts\//.test(e), subject, topic};
     if (chapters.length) v.chapters = chapters;
     return v;
   }).filter(v => v.id && v.date);

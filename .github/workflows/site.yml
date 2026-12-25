@@ -1,10 +1,10 @@
-# Puts ARCHIDEIA online, and looks for new videos on the YouTube channel once a day.
+# Puts ARCHIDEIA online, and looks for new videos on the YouTube channel every hour.
 name: Put ARCHIDEIA online
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "23 5 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,6 +27,7 @@ jobs:
       - name: Look for new videos
         run: node tools/sync-videos.js || echo "YouTube did not answer. The app goes online with the videos it already has."
       - name: Save any new videos
+        id: save
         run: |
           git add videos.js thumbs
           if ! git diff --cached --quiet; then
@@ -34,9 +35,13 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Add new videos from the channel"
             git push
+            echo "new=yes" >> "$GITHUB_OUTPUT"
           fi
+      # An hourly check that finds nothing new stops here.
       - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'schedule' || steps.save.outputs.new == 'yes'
         with:
           path: .
       - id: online
+        if: github.event_name != 'schedule' || steps.save.outputs.new == 'yes'
         uses: actions/deploy-pages@v5
